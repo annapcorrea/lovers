@@ -19,7 +19,7 @@ let plot = {};
 let lastQuoteIndex = -1;
 
 function preload() {
-  source = loadTable("midsummer.csv", "csv", "header");
+  source = loadTable("data/midsummer.csv", "csv", "header");
 }
 
 function setup() {

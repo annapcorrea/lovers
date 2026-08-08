@@ -20,7 +20,7 @@ button,
 .metric,
 #canvas-wrap,
 #canvas-wrap canvas {
-  cursor: url("flower-cursor.svg") 16 16, auto !important;
+  cursor: url("../icons/flower-cursor.svg") 16 16, auto !important;
 }
 
 html,
