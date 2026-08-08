@@ -1,0 +1,698 @@
+play,play_title,act,scene,player,line_number,line_text,valence,arousal
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.54,So is Lysander.,0.0,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.58,I would my father looked but with my eyes.,0.22600000000000003,-0.19039999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.60,I do entreat your Grace to pardon me.,0.115,-0.05833333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.61,"I know not by what power I am made bold,",0.13542857142857143,0.04528571428571428
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.62,Nor how it may concern my modesty,0.09280000000000001,-0.15760000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.63,In such a presence here to plead my thoughts;,0.13833333333333334,-0.011833333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.64,But I beseech your Grace that I may know,0.17657142857142857,-0.16642857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.65,The worst that may befall me in this case,-0.08866666666666667,-0.09516666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.66,If I refuse to wed Demetrius.,-0.10800000000000001,0.0345
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.81,"So will I grow, so live, so die, my lord,",0.2564,0.11520000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.82,Ere I will yield my virgin patent up,0.35233333333333333,0.006000000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.83,Unto his Lordship whose unwishèd yoke,-0.20866666666666667,0.07933333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.84,My soul consents not to give sovereignty.,0.3695,-0.2025
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,DEMETRIUS,1.1.93,"Relent, sweet Hermia, and, Lysander, yield",0.308,-0.15025
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,DEMETRIUS,1.1.94,Thy crazèd title to my certain right.,0.354,-0.21699999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.95,"You have her father’s love, Demetrius.",0.7113333333333333,-0.074
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.96,Let me have Hermia’s. Do you marry him.,0.3,0.030000000000000006
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.101,"I am, my lord, as well derived as he,",0.2757142857142857,-0.04471428571428571
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.102,As well possessed. My love is more than his;,0.3861666666666667,0.14049999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.103,My fortunes every way as fairly ranked,0.297,-0.05650000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.104,( If not with vantage) as Demetrius’;,0.12,0.066
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.105,And ( which is more than all these boasts can be),0.166375,-0.1
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.106,I am beloved of beauteous Hermia.,0.4845,-0.12875
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.107,Why should not I then prosecute my right?,0.1042,0.1016
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.108,"Demetrius, I’ll avouch it to his head,",0.02,-0.11266666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.109,"Made love to Nedar’s daughter, Helena,",0.45299999999999996,0.20775000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.110,"And won her soul; and she, sweet lady, dotes,",0.3168,-0.1524
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.111,"Devoutly dotes, dotes in idolatry,",0.127,-0.2625
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.112,Upon this spotted and inconstant man.,-0.1994,0.0754
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.130,"How now, my love? Why is your cheek so pale?",0.1405,-0.0021249999999999915
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.131,How chance the roses there do fade so fast?,0.16066666666666668,0.037
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.132,"Belike for want of rain, which I could well",0.2037142857142857,-0.083
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.133,Beteem them from the tempest of my eyes.,0.0020000000000000018,0.04880000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.134,"Ay me! For aught that I could ever read,",0.05266666666666666,-0.22583333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.135,"Could ever hear by tale or history,",0.26080000000000003,-0.23199999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.136,The course of true love never did run smooth.,0.28325,0.063625
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.137,But either it was different in blood—,-0.12300000000000001,-0.08816666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.138,O cross! Too high to be enthralled to low.,0.08475,-0.15175
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.139,Or else misgraffèd in respect of years—,0.41100000000000003,-0.27666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.140,O spite! Too old to be engaged to young.,0.029000000000000015,-0.021333333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.141,Or else it stood upon the choice of friends—,0.208,-0.09399999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.142,"O hell, to choose love by another’s eyes!",0.098,0.039
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.143,"Or, if there were a sympathy in choice,",0.22880000000000003,0.0068000000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.144,"War, death, or sickness did lay siege to it,",-0.39025,0.273625
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.145,"Making it momentany as a sound,",0.17666666666666667,-0.011999999999999992
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.146,"Swift as a shadow, short as any dream,",0.01849999999999999,-0.15333333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.147,"Brief as the lightning in the collied night,",-0.001999999999999995,-0.060500000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.148,"That, in a spleen, unfolds both heaven and Earth,",0.204,-0.23316666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.149,"And, ere a man hath power to say “ Behold!”",0.10828571428571429,-0.12114285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.150,The jaws of darkness do devour it up.,-0.05257142857142857,0.2345714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.151,So quick bright things come to confusion.,0.13233333333333333,-0.010666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.152,"If then true lovers have been ever crossed,",0.19466666666666668,-0.17900000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.153,It stands as an edict in destiny.,0.048500000000000015,-0.0905
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.154,Then let us teach our trial patience,0.18357142857142858,-0.094
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.155,"Because it is a customary cross,",0.05920000000000001,-0.25179999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.156,"As due to love as thoughts and dreams and sighs,",0.26,-0.043555555555555556
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.157,"Wishes and tears, poor fancy’s followers.",-0.16175,0.18225000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.158,"A good persuasion. Therefore, hear me, Hermia:",0.41300000000000003,-0.06849999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.159,"I have a widow aunt, a dowager",0.08700000000000001,-0.35175
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.160,"Of great revenue, and she hath no child.",0.4143333333333333,0.045000000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.161,"From Athens is her house remote seven leagues,",0.08679999999999999,-0.3068
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.162,And she respects me as her only son.,0.2528,-0.0992
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.163,"There, gentle Hermia, may I marry thee;",0.37879999999999997,-0.1636
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.164,And to that place the sharp Athenian law,0.09066666666666666,-0.008499999999999995
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.165,"Cannot pursue us. If thou lovest me, then",-0.04983333333333334,0.05066666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.166,"Steal forth thy father’s house tomorrow night,",0.10333333333333333,-0.023166666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.167,And in the wood a league without the town,-0.0196,-0.3456
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.168,( Where I did meet thee once with Helena,0.05333333333333334,-0.05116666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.169,"To do observance to a morn of May),",0.12771428571428572,-0.1657142857142857
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.170,There will I stay for thee.,0.12079999999999999,-0.2468
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.171,"My good Lysander,",0.876,-0.264
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.172,"I swear to thee by Cupid’s strongest bow,",0.15866666666666665,-0.07333333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.173,"By his best arrow with the golden head,",0.23466666666666666,-0.059
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.174,"By the simplicity of Venus’ doves,",0.11133333333333334,-0.16666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.175,"By that which knitteth souls and prospers loves,",0.07780000000000001,-0.1106
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.176,And by that fire which burned the Carthage queen,-0.023428571428571434,0.18214285714285713
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.177,"When the false Trojan under sail was seen,",-0.14042857142857143,-0.11742857142857144
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.178,By all the vows that ever men have broke,0.0006666666666666673,0.005833333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.179,"( In number more than ever women spoke),",0.35400000000000004,-0.02225000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.180,"In that same place thou hast appointed me,",-0.027000000000000003,0.023399999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.181,Tomorrow truly will I meet with thee.,0.3,-0.202
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.182,"Keep promise, love. Look, here comes Helena.",0.5492,-0.04319999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.183,"Godspeed, fair Helena. Whither away?",0.2855,0.12425000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.184,Call you me “ fair”? That “ fair” again unsay.,0.268,0.10300000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.185,Demetrius loves your fair. O happy fair!,0.55825,0.1745
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.186,Your eyes are lodestars and your tongue’s sweet air,0.1695,-0.17700000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.187,More tunable than lark to shepherd’s ear,0.1795,-0.27466666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.188,"When wheat is green, when hawthorn buds appear.",0.132,-0.16766666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.189,"Sickness is catching. O, were favor so!",-0.04160000000000001,0.11999999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.190,"Yours would I catch, fair Hermia, ere I go.",0.13,-0.1364
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.191,"My ear should catch your voice, my eye your eye;",0.049375,-0.24812499999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.192,My tongue should catch your tongue’s sweet melody.,0.19185714285714286,-0.10442857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.194,"Were the world mine, Demetrius being bated,",0.20666666666666667,-0.12533333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.195,The rest I’d give to be to you translated.,0.38683333333333336,-0.286
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.196,"O, teach me how you look and with what art",0.24885714285714286,-0.050857142857142865
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.197,You sway the motion of Demetrius’ heart!,0.342,0.067
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.198,"I frown upon him, yet he loves me still.",0.014000000000000007,-0.17166666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.199,"O, that your frowns would teach my smiles such skill!",0.30628571428571433,0.09228571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.201,"I give him curses, yet he gives me love.",0.42140000000000005,0.005200000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.202,"O, that my prayers could such affection move!",0.22160000000000002,0.04359999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.203,"The more I hate, the more he follows me.",0.25175000000000003,0.151
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.204,"The more I love, the more he hateth me.",0.73525,0.0835
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.205,"His folly, Helena, is no fault of mine.",-0.176,0.1236
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.206,None but your beauty. Would that fault were mine!,-0.014444444444444446,-0.03366666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.207,Take comfort: he no more shall see my face.,0.4417142857142857,-0.25857142857142856
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.208,Lysander and myself will fly this place.,0.17700000000000002,-0.018666666666666654
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.209,Before the time I did Lysander see,0.11,-0.11925
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.210,Seemed Athens as a paradise to me.,0.25,0.02666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.211,"O, then, what graces in my love do dwell",0.3464,-0.006799999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.212,That he hath turned a heaven unto a hell!,0.11716666666666668,0.08966666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.213,"Helen, to you our minds we will unfold.",0.1774,0.0506
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.214,Tomorrow night when Phoebe doth behold,0.2,-0.22719999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.215,"Her silver visage in the wat’ry glass,",0.24933333333333332,-0.18933333333333335
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.216,Decking with liquid pearl the bladed grass,0.22000000000000003,-0.1116
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.217,"( A time that lovers’ flights doth still conceal),",-0.017,-0.34500000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.218,Through Athens’ gates have we devised to steal.,0.08166666666666668,0.19583333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.219,And in the wood where often you and I,0.02,-0.124
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.220,"Upon faint primrose beds were wont to lie,",-0.21885714285714286,-0.11142857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.221,"Emptying our bosoms of their counsel sweet,",0.1048,-0.0252
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.222,There my Lysander and myself shall meet,0.10800000000000001,-0.042
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.223,And thence from Athens turn away our eyes,0.01428571428571429,-0.14342857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.224,To seek new friends and stranger companies.,0.23399999999999999,0.05357142857142857
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.225,"Farewell, sweet playfellow. Pray thou for us,",0.153,-0.03471428571428571
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.226,And good luck grant thee thy Demetrius.—,0.4044,-0.22479999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.227,"Keep word, Lysander. We must starve our sight",0.01842857142857143,-0.10842857142857142
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HERMIA,1.1.228,From lovers’ food till morrow deep midnight.,0.21433333333333335,-0.19733333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.229,"I will, my Hermia.",0.396,-0.184
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.230,"Helena, adieu.",-0.5,-0.058
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,LYSANDER,1.1.231,"As you on him, Demetrius dote on you!",0.13340000000000002,-0.126
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.232,How happy some o’er other some can be!,0.22757142857142856,-0.1242857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.233,Through Athens I am thought as fair as she.,0.19733333333333336,-0.028833333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.234,But what of that? Demetrius thinks not so.,0.0,0.03075
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.235,He will not know what all but he do know.,0.33533333333333337,-0.06644444444444446
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.236,"And, as he errs, doting on Hermia’s eyes,",0.31783333333333336,-0.102
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.237,"So I, admiring of his qualities.",0.474,0.058666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.238,"Things base and vile, holding no quantity,",-0.047666666666666656,-0.18600000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.239,Love can transpose to form and dignity.,0.2725714285714286,-0.055714285714285716
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.240,Love looks not with the eyes but with the mind;,0.3026666666666667,-0.055333333333333325
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.241,And therefore is winged Cupid painted blind.,0.1316,-0.12079999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.242,Nor hath Love’s mind of any judgment taste.,0.282,0.02033333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.243,"Wings, and no eyes, figure unheedy haste.",0.163,-0.074
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.244,And therefore is Love said to be a child,0.31314285714285717,-0.06771428571428571
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.245,Because in choice he is so oft beguiled.,0.2202,-0.09380000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.246,"As waggish boys in game themselves forswear,",0.20074999999999998,0.24474999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.247,So the boy Love is perjured everywhere.,0.096,0.25825000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.248,"For, ere Demetrius looked on Hermia’s eyne,",-0.014,-0.12533333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.249,He hailed down oaths that he was only mine;,0.14485714285714285,-0.07285714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.250,"And when this hail some heat from Hermia felt,",0.033999999999999996,0.039
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.251,"So he dissolved, and show’rs of oaths did melt.",0.06828571428571428,0.06271428571428572
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.252,I will go tell him of fair Hermia’s flight.,0.20485714285714285,-0.03257142857142857
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.253,Then to the wood will he tomorrow night,0.25357142857142856,-0.182
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.254,"Pursue her. And, for this intelligence",0.1,0.148
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.255,"If I have thanks, it is a dear expense.",0.24914285714285714,-0.11285714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.256,"But herein mean I to enrich my pain,",-0.041,0.09883333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,1,1,HELENA,1.1.257,To have his sight thither and back again.,0.09457142857142857,-0.21714285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.195,I love thee not; therefore pursue me not.,0.2155,0.023
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.196,Where is Lysander and fair Hermia?,0.156,0.0285
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.197,The one I’ll stay; the other stayeth me.,0.07866666666666666,-0.46866666666666673
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.198,"Thou told’st me they were stol’n unto this wood,",-0.018,-0.14833333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.199,"And here am I, and wood within this wood",0.01775,-0.1865
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.200,Because I cannot meet my Hermia.,0.018,-0.12233333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.201,"Hence, get thee gone, and follow me no more.",0.1775,-0.15566666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.202,"You draw me, you hard-hearted adamant!",0.0865,0.048
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.203,"But yet you draw not iron, for my heart",0.15966666666666665,-0.06666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.204,"Is true as steel. Leave you your power to draw,",0.15888888888888889,-0.04666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.205,And I shall have no power to follow you.,0.21766666666666667,-0.015666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.206,Do I entice you? Do I speak you fair?,0.37520000000000003,0.2048
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.207,Or rather do I not in plainest truth,0.3466666666666667,-0.18400000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.208,"Tell you I do not, nor I cannot love you?",0.243,-0.032999999999999995
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.209,And even for that do I love you the more.,0.33383333333333337,0.0845
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.210,"I am your spaniel, and, Demetrius,",0.0305,-0.0325
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.211,The more you beat me I will fawn on you.,0.1746,-0.03400000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.212,"Use me but as your spaniel: spurn me, strike me,",-0.161,0.125
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.213,"Neglect me, lose me; only give me leave",-0.28600000000000003,-0.1004
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.214,( Unworthy as I am) to follow you.,-0.0556,-0.023200000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.215,What worser place can I beg in your love,0.17500000000000002,-0.026999999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.216,( And yet a place of high respect with me),0.20585714285714288,-0.13542857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.217,Than to be usèd as you use your dog?,0.13671428571428573,-0.11485714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.218,"Tempt not too much the hatred of my spirit,",-0.15566666666666668,0.13133333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.219,For I am sick when I do look on thee.,-0.0017500000000000016,-0.098
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.220,And I am sick when I look not on you.,-0.059000000000000004,-0.04666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.221,You do impeach your modesty too much,0.05200000000000002,0.02133333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.222,To leave the city and commit yourself,0.08799999999999998,-0.10133333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.223,"Into the hands of one that loves you not,",0.021,-0.08474999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.224,To trust the opportunity of night,0.382,0.059399999999999994
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.225,And the ill counsel of a desert place,-0.09699999999999999,-0.17700000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.226,With the rich worth of your virginity.,0.3213333333333333,0.10433333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.227,Your virtue is my privilege. For that,0.22150000000000003,0.0355
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.228,"It is not night when I do see your face,",0.11850000000000001,-0.18875
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.229,Therefore I think I am not in the night.,0.19999999999999998,-0.15
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.230,"Nor doth this wood lack worlds of company,",0.05000000000000001,-0.21766666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.231,"For you, in my respect, are all the world.",0.23420000000000002,-0.1404
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.232,"Then, how can it be said I am alone",0.047142857142857146,-0.24971428571428572
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.233,When all the world is here to look on me?,0.11499999999999999,-0.04425
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.234,I’ll run from thee and hide me in the brakes,-0.007999999999999998,-0.0012000000000000044
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.235,And leave thee to the mercy of wild beasts.,-0.026857142857142857,-0.09542857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.236,The wildest hath not such a heart as you.,0.19740000000000002,0.2222
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.237,Run when you will. The story shall be changed:,0.19057142857142859,-0.114
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.238,Apollo flies and Daphne holds the chase;,-0.18033333333333335,0.5713333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.239,The dove pursues the griffin; the mild hind,0.1325,-0.29300000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.240,Makes speed to catch the tiger. Bootless speed,0.03816666666666666,0.18883333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.241,When cowardice pursues and valor flies!,-0.0802,0.21679999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.242,"I will not stay thy questions. Let me go,",0.11950000000000001,-0.2515
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.243,"Or if thou follow me, do not believe",0.24720000000000003,-0.029200000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,DEMETRIUS,2.1.244,But I shall do thee mischief in the wood.,0.01966666666666667,-0.11699999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.245,"Ay, in the temple, in the town, the field,",0.1515,-0.2475
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.246,"You do me mischief. Fie, Demetrius!",0.05500000000000001,0.382
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.247,Your wrongs do set a scandal on my sex.,0.03866666666666667,0.26333333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.248,We cannot fight for love as men may do.,0.17855555555555555,0.111
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.249,We should be wooed and were not made to woo.,0.12275,0.123125
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.250,I’ll follow thee and make a heaven of hell,0.07628571428571429,-0.051
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,1,HELENA,2.1.251,To die upon the hand I love so well.,0.18400000000000002,-0.0001666666666666622
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.41,"Fair love, you faint with wand’ring in the wood.",0.16742857142857143,-0.11885714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.42,"And, to speak troth, I have forgot our way.",0.0822857142857143,-0.14342857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.43,"We’ll rest us, Hermia, if you think it good,",0.40885714285714286,-0.13985714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.44,And tarry for the comfort of the day.,0.158,-0.19566666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.45,"Be it so, Lysander. Find you out a bed,",0.2192,-0.2692
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.46,For I upon this bank will rest my head.,0.1937142857142857,-0.21228571428571427
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.47,One turf shall serve as pillow for us both;,0.12322222222222222,-0.2798888888888889
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.48,"One heart, one bed, two bosoms, and one troth.",0.16485714285714287,-0.3574285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.49,"Nay, good Lysander. For my sake, my dear,",0.26080000000000003,-0.134
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.50,Lie further off yet. Do not lie so near.,-0.17614285714285713,0.08485714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.51,"O, take the sense, sweet, of my innocence!",0.4316,-0.1472
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.52,Love takes the meaning in love’s conference.,0.6735,0.17200000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.53,"I mean that my heart unto yours is knit,",0.1588,-0.1402
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.54,So that but one heart we can make of it;,0.18855555555555556,-0.07155555555555555
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.55,Two bosoms interchainèd with an oath—,0.042,-0.12333333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.56,So then two bosoms and a single troth.,-0.0945,-0.22299999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.57,"Then by your side no bed-room me deny,",0.025142857142857144,-0.1682857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.58,"For lying so, Hermia, I do not lie.",-0.246,0.2385
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.59,Lysander riddles very prettily.,0.384,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.60,Now much beshrew my manners and my pride,0.2632,-0.06559999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.61,If Hermia meant to say Lysander lied.,-0.1266,-0.0704
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.62,"But, gentle friend, for love and courtesy,",0.4794285714285714,-0.07999999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.63,Lie further off in human modesty.,0.021800000000000017,-0.1196
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.64,"Such separation, as may well be said,",0.19066666666666668,-0.15633333333333335
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.65,Becomes a virtuous bachelor and a maid.,0.18975,-0.09125
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.66,"So far be distant; and good night, sweet friend.",0.192,-0.26075
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.67,Thy love ne’er alter till thy sweet life end!,0.20333333333333334,0.023333333333333345
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.68,"“ Amen, amen” to that fair prayer, say I,",0.33999999999999997,-0.2895714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.69,And then end life when I end loyalty!,0.05685714285714286,-0.08028571428571428
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.70,Here is my bed. Sleep give thee all his rest!,0.27475,-0.39225
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.71,With half that wish the wisher’s eyes be pressed!,0.2835714285714286,-0.21485714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.90,"Stay, though thou kill me, sweet Demetrius.",-0.08,0.0536
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,DEMETRIUS,2.2.91,"I charge thee, hence, and do not haunt me thus.",-0.01066666666666666,0.019000000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.92,"O, wilt thou darkling leave me? Do not so.",-0.1145,-0.1415
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,DEMETRIUS,2.2.93,"Stay, on thy peril. I alone will go.",-0.10099999999999999,-0.09966666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.94,"O, I am out of breath in this fond chase.",0.13285714285714287,0.10628571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.95,"The more my prayer, the lesser is my grace.",0.3174,-0.32480000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.96,"Happy is Hermia, wheresoe’er she lies,",0.4925,0.235
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.97,For she hath blessèd and attractive eyes.,0.365,-0.10733333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.98,How came her eyes so bright? Not with salt tears.,0.06357142857142858,-0.011571428571428566
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.99,"If so, my eyes are oftener washed than hers.",0.178,-0.1628
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.100,"No, no, I am as ugly as a bear,",-0.154,0.08
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.101,For beasts that meet me run away for fear.,-0.10457142857142857,0.1524285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.102,Therefore no marvel though Demetrius,0.302,0.10066666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.103,Do as a monster fly my presence thus.,0.1456666666666667,0.22966666666666669
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.104,What wicked and dissembling glass of mine,-0.06133333333333333,0.04833333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.105,Made me compare with Hermia’s sphery eyne?,0.034666666666666665,0.161
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.106,"But who is here? Lysander, on the ground!",0.0068000000000000005,-0.0628
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.107,"Dead or asleep? I see no blood, no wound.—",-0.33599999999999997,-0.1262
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.108,"Lysander, if you live, good sir, awake.",0.44279999999999997,-0.07360000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.109,And run through fire I will for thy sweet sake.,0.0695,0.132875
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.110,"Transparent Helena! Nature shows art,",0.474,-0.41733333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.111,That through thy bosom makes me see thy heart.,0.22960000000000003,-0.025200000000000007
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.112,"Where is Demetrius? O, how fit a word",0.0624,-0.118
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.113,Is that vile name to perish on my sword!,-0.1525,0.024624999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.114,"Do not say so. Lysander, say not so.",0.208,-0.22133333333333335
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.115,"What though he love your Hermia? Lord, what though?",0.21837499999999999,0.010000000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.117,Yet Hermia still loves you. Then be content.,0.1902,-0.3856
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.118,"Content with Hermia? No, I do repent",0.1915,-0.11699999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.119,The tedious minutes I with her have spent.,-0.17149999999999999,-0.2045
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.120,"Not Hermia, but Helena I love.",0.498,0.167
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.121,Who will not change a raven for a dove?,0.2124,-0.13440000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.122,"The will of man is by his reason swayed,",0.19160000000000002,-0.0548
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.123,And reason says you are the worthier maid.,0.0748,0.028199999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.124,Things growing are not ripe until their season;,0.16066666666666665,-0.16766666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.125,"So I, being young, till now ripe not to reason.",0.22400000000000003,-0.18519999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.126,"And touching now the point of human skill,",0.27914285714285714,-0.12428571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.127,Reason becomes the marshal to my will,0.22400000000000003,-0.013499999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.128,"And leads me to your eyes, where I o’erlook",0.09666666666666668,-0.08333333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.129,Love’s stories written in love’s richest book.,0.7548333333333334,-0.06883333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.130,Wherefore was I to this keen mockery born?,0.12714285714285714,0.09985714285714285
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.131,When at your hands did I deserve this scorn?,-0.02514285714285715,0.14014285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.132,"Is ’t not enough, is ’t not enough, young man,",-0.125,-0.085
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.133,"That I did never, no, nor never can",-0.12160000000000001,0.024000000000000007
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.134,"Deserve a sweet look from Demetrius’ eye,",0.288,-0.1808
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.135,But you must flout my insufficiency?,-0.40525,0.07325000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.136,"Good troth, you do me wrong, good sooth, you do,",0.3638333333333333,-0.13983333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.137,In such disdainful manner me to woo.,-0.05560000000000002,0.005800000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.138,But fare you well. Perforce I must confess,0.03833333333333334,0.026166666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.139,I thought you lord of more true gentleness.,0.5181666666666667,-0.21466666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.140,"O, that a lady of one man refused",0.023599999999999986,-0.0854
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HELENA,2.2.141,Should of another therefore be abused!,-0.10049999999999999,-0.05583333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.142,"She sees not Hermia.— Hermia, sleep thou there,",0.1095,-0.19175
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.143,And never mayst thou come Lysander near.,-0.052000000000000005,-0.176
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.144,"For, as a surfeit of the sweetest things",0.1912,-0.1
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.145,"The deepest loathing to the stomach brings,",-0.15,-0.11975000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.146,Or as the heresies that men do leave,0.018000000000000006,-0.039400000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.147,"Are hated most of those they did deceive,",-0.027428571428571438,0.17885714285714285
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.148,"So thou, my surfeit and my heresy,",-0.15666666666666665,0.17666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.149,"Of all be hated, but the most of me!",0.17566666666666667,-0.08666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.150,"And, all my powers, address your love and might",0.20557142857142857,0.13585714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,LYSANDER,2.2.151,To honor Helen and to be her knight.,0.28200000000000003,-0.07733333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.152,"Help me, Lysander, help me! Do thy best",0.4745,-0.02
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.153,To pluck this crawling serpent from my breast.,-0.08566666666666667,0.06933333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.154,"Ay me, for pity! What a dream was here!",0.03514285714285713,-0.11614285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.155,"Lysander, look how I do quake with fear.",-0.14266666666666666,0.21366666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.156,"Methought a serpent ate my heart away,",-0.1415,-0.03749999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.157,And you sat smiling at his cruel prey.,-0.02233333333333334,0.1205
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.158,"Lysander! What, removed? Lysander, lord!",-0.15933333333333333,-0.3223333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.159,"What, out of hearing? Gone? No sound, no word?",0.07942857142857143,-0.10828571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.160,"Alack, where are you? Speak, an if you hear.",0.21000000000000002,-0.039599999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.161,"Speak, of all loves! I swoon almost with fear.—",-0.11599999999999999,0.05514285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.162,No? Then I well perceive you are not nigh.,0.3224,-0.1694
+a-midsummer-nights-dream,A Midsummer Night's Dream,2,2,HERMIA,2.2.163,Either death or you I’ll find immediately.,-0.17149999999999999,0.1975
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.45,"O, why rebuke you him that loves you so?",-0.1925,0.2745
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.46,Lay breath so bitter on your bitter foe!,-0.22514285714285712,0.08828571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.47,"Now I but chide, but I should use thee worse,",-0.16975,-0.0012499999999999933
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.48,"For thou, I fear, hast given me cause to curse.",-0.27785714285714286,0.26057142857142856
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.49,"If thou hast slain Lysander in his sleep,",-0.123,0.1716
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.50,"Being o’er shoes in blood, plunge in the deep",-0.1275,0.0855
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.51,And kill me too.,-0.2986666666666667,0.294
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.52,The sun was not so true unto the day,0.496,-0.21825
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.53,As he to me. Would he have stolen away,0.069,-0.04875
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.54,From sleeping Hermia? I’ll believe as soon,0.2425,-0.29225
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.55,"This whole Earth may be bored, and that the moon",0.134,-0.3258888888888889
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.56,May through the center creep and so displease,-0.09266666666666667,-0.03516666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.57,Her brother’s noontide with th’ Antipodes.,0.314,-0.162
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.58,It cannot be but thou hast murdered him.,-0.03157142857142857,-0.015142857142857149
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.59,"So should a murderer look, so dead, so grim.",-0.34900000000000003,0.131
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.60,"So should the murdered look, and so should I,",0.151,-0.05399999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.61,Pierced through the heart with your stern cruelty.,-0.026142857142857134,0.18342857142857144
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.62,"Yet you, the murderer, look as bright, as clear,",0.13457142857142856,0.07514285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.63,As yonder Venus in her glimmering sphere.,0.16533333333333333,-0.262
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.64,What’s this to my Lysander? Where is he?,0.10183333333333333,0.007666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.65,"Ah, good Demetrius, wilt thou give him me?",0.1656,-0.1728
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.66,I had rather give his carcass to my hounds.,-0.128,-0.1745
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.67,"Out, dog! Out, cur! Thou driv’st me past the bounds",0.0034285714285714262,-0.038
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.68,"Of maiden’s patience. Hast thou slain him, then?",-0.0001249999999999897,0.10125
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.69,Henceforth be never numbered among men.,-0.0016,-0.236
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.70,"O, once tell true! Tell true, even for my sake!",0.224,-0.15771428571428572
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.71,"Durst thou have looked upon him, being awake?",0.162,-0.1036
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.72,And hast thou killed him sleeping? O brave touch!,0.1827142857142857,0.07185714285714284
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.73,"Could not a worm, an adder, do so much?",-0.1248,-0.1056
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.74,"An adder did it, for with doubler tongue",-0.023333333333333334,0.028500000000000008
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.75,"Than thine, thou serpent, never adder stung.",-0.35450000000000004,0.15566666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.76,You spend your passion on a misprised mood.,0.2984,0.244
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.77,"I am not guilty of Lysander’s blood,",-0.323,0.227
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.78,"Nor is he dead, for aught that I can tell.",-0.0028750000000000043,-0.165625
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.79,"I pray thee, tell me then that he is well.",0.267625,-0.2285
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.80,"An if I could, what should I get therefor?",0.11259999999999999,-0.037
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.81,A privilege never to see me more.,0.2016,-0.07680000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.82,And from thy hated presence part I so.,0.2685,-0.14550000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.83,"See me no more, whether he be dead or no.",0.154,-0.22833333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.84,There is no following her in this fierce vein.,-0.1488,0.1
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.85,"Here, therefore, for a while I will remain.",0.18066666666666667,-0.11033333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.86,So sorrow’s heaviness doth heavier grow,-0.166,-0.09040000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.87,"For debt that bankrout sleep doth sorrow owe,",-0.15,-0.2227142857142857
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.88,"Which now in some slight measure it will pay,",0.08900000000000001,-0.153
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.89,If for his tender here I make some stay.,0.15342857142857144,-0.08142857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.124,Why should you think that I should woo in scorn?,0.035714285714285705,0.198
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.125,Scorn and derision never come in tears.,-0.3875,0.13583333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.126,"Look when I vow, I weep; and vows so born,",0.06566666666666666,0.023000000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.127,In their nativity all truth appears.,0.3605,-0.1315
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.128,"How can these things in me seem scorn to you,",-0.068,-0.10485714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.129,Bearing the badge of faith to prove them true?,0.23750000000000002,-0.11725000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.130,You do advance your cunning more and more.,0.31828571428571434,0.058571428571428566
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.131,"When truth kills truth, O devilish holy fray!",0.2213333333333333,-0.06033333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.132,These vows are Hermia’s. Will you give her o’er?,0.224,-0.123
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.133,Weigh oath with oath and you will nothing weigh.,-0.054125000000000006,-0.1425
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.135,"Your vows to her and me, put in two scales,",-0.006999999999999999,-0.19066666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.136,"Will even weigh, and both as light as tales.",0.09142857142857143,-0.13685714285714284
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.137,I had no judgment when to her I swore.,-0.11249999999999999,0.0885
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.138,"Nor none, in my mind, now you give her o’er.",0.1185,-0.263
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.139,"Demetrius loves her, and he loves not you.",0.3055,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.140,"O Helen, goddess, nymph, perfect, divine!",0.6525,0.0655
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.141,"To what, my love, shall I compare thine eyne?",0.18666666666666665,-0.0056666666666666645
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.142,"Crystal is muddy. O, how ripe in show",0.08466666666666667,-0.074
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.143,"Thy lips, those kissing cherries, tempting grow!",0.43125,0.10450000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.144,"That pure congealèd white, high Taurus’ snow,",0.14820000000000003,-0.2464
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.145,"Fanned with the eastern wind, turns to a crow",-0.08960000000000001,-0.0948
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.146,"When thou hold’st up thy hand. O, let me kiss",0.19971428571428573,0.05314285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.147,"This princess of pure white, this seal of bliss!",0.2505,-0.10475
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.148,O spite! O hell! I see you all are bent,-0.30599999999999994,0.0706
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.149,To set against me for your merriment.,0.07299999999999998,0.13016666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.150,"If you were civil and knew courtesy,",0.16133333333333333,-0.155
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.151,You would not do me thus much injury.,-0.1152,0.09160000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.152,"Can you not hate me, as I know you do,",0.05120000000000002,0.028399999999999988
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.153,But you must join in souls to mock me too?,0.054714285714285715,-0.09942857142857142
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.154,"If you were men, as men you are in show,",0.049428571428571426,0.07742857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.155,"You would not use a gentle lady so,",0.316,-0.19799999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.156,"To vow and swear and superpraise my parts,",0.04,-0.028666666666666663
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.157,"When, I am sure, you hate me with your hearts.",0.06542857142857143,0.036714285714285706
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.158,"You both are rivals and love Hermia,",0.258,0.03200000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.159,And now both rivals to mock Helena.,-0.0036000000000000047,-0.0316
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.160,"A trim exploit, a manly enterprise,",0.135,0.1845
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.161,To conjure tears up in a poor maid’s eyes,-0.089,0.10557142857142858
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.162,With your derision! None of noble sort,0.01942857142857143,-0.07828571428571428
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.163,Would so offend a virgin and extort,-0.3106,0.1962
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.164,"A poor soul’s patience, all to make you sport.",0.21314285714285713,-0.19342857142857145
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.165,"You are unkind, Demetrius. Be not so,",-0.12999999999999998,-0.23399999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.166,For you love Hermia; this you know I know.,0.4112,-0.04440000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.167,"And here with all goodwill, with all my heart,",0.221,-0.04325
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.168,In Hermia’s love I yield you up my part.,0.5975,0.20950000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.169,"And yours of Helena to me bequeath,",0.1215,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.170,Whom I do love and will do till my death.,0.09750000000000002,0.04850000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.171,Never did mockers waste more idle breath.,-0.16516666666666668,-0.06116666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.172,"Lysander, keep thy Hermia. I will none.",0.09066666666666666,-0.316
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.173,"If e’er I loved her, all that love is gone.",0.20485714285714285,-0.03214285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.174,"My heart to her but as guest-wise sojourned,",0.308,-0.08666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.175,"And now to Helen is it home returned,",0.15566666666666665,-0.151
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.176,There to remain.,0.13933333333333334,-0.09000000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.177,"Helen, it is not so.",0.0,-0.141
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.178,"Disparage not the faith thou dost not know,",0.20940000000000003,-0.09120000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.179,Lest to thy peril thou aby it dear.,-0.09985714285714287,0.07999999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.180,Look where thy love comes. Yonder is thy dear.,0.40399999999999997,-0.04666666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.181,"Dark night, that from the eye his function takes,",0.007000000000000006,-0.20216666666666663
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.182,The ear more quick of apprehension makes;,0.15660000000000002,0.07640000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.183,"Wherein it doth impair the seeing sense,",0.07683333333333335,-0.14733333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.184,It pays the hearing double recompense.,0.345,-0.0765
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.185,"Thou art not by mine eye, Lysander, found;",0.288,-0.17033333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.186,"Mine ear, I thank it, brought me to thy sound.",0.2662857142857143,-0.15399999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.187,But why unkindly didst thou leave me so?,-0.25,-0.020599999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.188,Why should he stay whom love doth press to go?,0.1678,0.013800000000000007
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.189,What love could press Lysander from my side?,0.163,-0.06433333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.190,"Lysander’s love, that would not let him bide,",0.09533333333333333,-0.03416666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.191,"Fair Helena, who more engilds the night",0.4956666666666667,-0.03133333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.192,Than all yon fiery oes and eyes of light.,0.1222857142857143,-0.05314285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.193,Why seek’st thou me? Could not this make thee know,0.14275,-0.111875
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.195,The hate I bear thee made me leave thee so?,-0.21533333333333335,-0.026499999999999985
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.196,You speak not as you think. It cannot be.,0.16266666666666665,-0.21733333333333335
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.197,"Lo, she is one of this confederacy!",0.0528,-0.0668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.198,Now I perceive they have conjoined all three,0.22533333333333336,-0.15933333333333335
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.199,To fashion this false sport in spite of me.—,-0.047999999999999994,0.10514285714285714
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.200,"Injurious Hermia, most ungrateful maid,",-0.17050000000000004,0.02200000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.201,"Have you conspired, have you with these contrived,",0.0295,0.04716666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.202,To bait me with this foul derision?,-0.245,-0.014333333333333325
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.203,"Is all the counsel that we two have shared,",0.20950000000000002,-0.03625
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.204,"The sisters’ vows, the hours that we have spent",0.09325000000000001,-0.034
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.205,When we have chid the hasty-footed time,0.073,0.1082
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.206,"For parting us— O, is all forgot?",-0.09583333333333333,-0.032
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.207,"All schooldays’ friendship, childhood innocence?",0.6,-0.06019999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.208,"We, Hermia, like two artificial gods,",0.08925,-0.17675
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.209,"Have with our needles created both one flower,",0.175625,-0.074375
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.210,"Both on one sampler, sitting on one cushion,",0.111375,-0.329625
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.211,"Both warbling of one song, both in one key,",0.1682857142857143,-0.26685714285714285
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.212,"As if our hands, our sides, voices, and minds",0.0,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.213,Had been incorporate. So we grew together,0.4344,0.07760000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.214,"Like to a double cherry, seeming parted,",0.292,-0.2915
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.215,"But yet an union in partition,",0.2345,-0.15250000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.216,Two lovely berries molded on one stem;,0.3127142857142857,-0.31214285714285717
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.217,"So with two seeming bodies but one heart,",0.12966666666666668,-0.16933333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.218,"Two of the first, like coats in heraldry,",0.1656,-0.1708
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.219,"Due but to one, and crownèd with one crest.",0.06933333333333333,-0.1491111111111111
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.220,"And will you rent our ancient love asunder,",0.04800000000000001,-0.09628571428571428
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.221,To join with men in scorning your poor friend?,0.08314285714285716,-0.07142857142857142
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.222,It is not friendly; ’tis not maidenly.,0.35424999999999995,-0.23249999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.223,"Our sex, as well as I, may chide you for it,",0.14966666666666667,0.061111111111111116
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.224,Though I alone do feel the injury.,-0.068,0.0344
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.225,I am amazèd at your words.,0.105,-0.142
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.226,I scorn you not. It seems that you scorn me.,-0.39,0.16975
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.227,"Have you not set Lysander, as in scorn,",-0.056,0.046
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.228,"To follow me and praise my eyes and face,",0.22114285714285714,-0.1862857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.229,"And made your other love, Demetrius,",0.188,0.0922
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.230,"Who even but now did spurn me with his foot,",-0.07683333333333334,0.12500000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.231,"To call me goddess, nymph, divine and rare,",0.23285714285714285,0.05714285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.232,"Precious, celestial? Wherefore speaks he this",0.44020000000000004,-0.11320000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.233,To her he hates? And wherefore doth Lysander,0.1466,-0.1072
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.234,Deny your love ( so rich within his soul),0.31,0.023666666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.235,"And tender me, forsooth, affection,",0.259,0.014499999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.236,"But by your setting on, by your consent?",0.07142857142857142,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.237,"What though I be not so in grace as you,",0.186,-0.1732
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.238,"So hung upon with love, so fortunate,",0.453,0.0945
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.239,"But miserable most, to love unloved?",-0.027666666666666673,-0.10816666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.240,This you should pity rather than despise.,-0.30100000000000005,-0.0398
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.241,I understand not what you mean by this.,0.08,-0.054400000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.242,"Ay, do. Persever, counterfeit sad looks,",-0.2555,0.066
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.243,"Make mouths upon me when I turn my back,",0.0536,-0.1784
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.244,"Wink each at other, hold the sweet jest up.",0.168375,0.03175
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.245,"This sport, well carried, shall be chronicled.",0.345,-0.14083333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.246,"If you have any pity, grace, or manners,",0.22080000000000002,-0.25
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.247,You would not make me such an argument.,0.0935,-0.07425
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.248,"But fare you well. ’Tis partly my own fault,",0.08566666666666667,-0.13683333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.249,Which death or absence soon shall remedy.,-0.2724,-0.1508
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.250,"Stay, gentle Helena. Hear my excuse,",0.22549999999999998,-0.1235
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.251,"My love, my life, my soul, fair Helena.",0.749,0.029499999999999995
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.252,O excellent!,0.94,0.174
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.253,"Sweet, do not scorn her so.",-0.03466666666666666,0.12466666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.254,"If she cannot entreat, I can compel.",-0.22679999999999997,0.05439999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.255,Thou canst compel no more than she entreat.,-0.08124999999999999,0.2035
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.256,Thy threats have no more strength than her weak prayers.—,0.28625,-0.094
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.258,"Helen, I love thee. By my life, I do.",0.4344,0.01200000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.259,"I swear by that which I will lose for thee,",-0.0215,-0.059625
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.260,To prove him false that says I love thee not.,0.035250000000000004,0.04225
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.261,I say I love thee more than he can do.,0.44,-0.11857142857142856
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.262,"If thou say so, withdraw and prove it too.",-0.0215,-0.0965
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.263,"Quick, come.",0.23299999999999998,0.023999999999999994
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.264,"Lysander, whereto tends all this?",0.0,-0.044333333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.265,"Away, you Ethiop!",-0.482,-0.284
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.266,"No, no. He’ll",0.611,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.267,"Seem to break loose. Take on as you would follow,",0.14266666666666666,-0.14733333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.269,"But yet come not. You are a tame man, go!",0.033,-0.062
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.270,"Hang off, thou cat, thou burr! Vile thing, let loose,",-0.12869999999999998,-0.1682
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.271,Or I will shake thee from me like a serpent.,-0.009666666666666665,-0.05133333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.272,"Why are you grown so rude? What change is this,",-0.08375,0.182125
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.273,Sweet love?,0.666,0.085
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.274,"Thy love? Out, tawny Tartar, out!",0.1052,-0.03359999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.275,"Out, loathèd med’cine! O, hated potion, hence!",-0.245,0.0215
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.276,Do you not jest?,0.19,0.284
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.277,"Yes, sooth, and so do you.",0.41850000000000004,-0.11150000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.278,"Demetrius, I will keep my word with thee.",0.18560000000000001,-0.3364
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.279,I would I had your bond. For I perceive,0.1252,-0.0316
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.280,A weak bond holds you. I’ll not trust your word.,0.11480000000000001,-0.1752
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.281,"What? Should I hurt her, strike her, kill her dead?",-0.5071666666666667,0.32783333333333337
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.282,"Although I hate her, I’ll not harm her so.",-0.6193333333333333,0.308
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.283,"What, can you do me greater harm than hate?",-0.10299999999999998,0.14366666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.284,"Hate me? Wherefore? O me, what news, my love?",0.08920000000000002,0.1716
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.285,Am not I Hermia? Are not you Lysander?,0.0,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.286,I am as fair now as I was erewhile.,0.14166666666666666,-0.022166666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.287,Since night you loved me; yet since night you left me.,0.15,-0.11028571428571429
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.289,"Why, then, you left me— O, the gods forbid!—",-0.2655,0.19475
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.290,"In earnest, shall I say?",0.156,-0.2833333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.291,"Ay, by my life,",0.2786666666666667,0.11466666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.292,And never did desire to see thee more.,0.15787500000000002,-0.022874999999999993
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.293,"Therefore be out of hope, of question, of doubt.",0.11511111111111111,-0.17466666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.294,"Be certain, nothing truer, ’tis no jest",0.2468,-0.2664
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.295,That I do hate thee and love Helena.,0.06633333333333334,0.08516666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.296,"O me! You juggler, you cankerblossom,",0.266,0.642
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.297,"You thief of love! What, have you come by night",0.11750000000000001,0.006749999999999994
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.298,And stol’n my love’s heart from him?,0.32999999999999996,0.0668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.299,"Fine, i’ faith.",0.656,-0.54
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.300,"Have you no modesty, no maiden shame,",0.17500000000000002,-0.1525
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.301,"No touch of bashfulness? What, will you tear",-0.0046666666666666705,-0.10183333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.302,Impatient answers from my gentle tongue?,0.06949999999999999,-0.003500000000000003
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.303,"Fie, fie, you counterfeit, you puppet, you!",-0.447,0.127
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.304,"“ Puppet”? Why so? Ay, that way goes the game.",0.04971428571428571,0.22199999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.305,Now I perceive that she hath made compare,0.106,0.06266666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.306,"Between our statures; she hath urged her height,",0.18939999999999999,0.1156
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.307,"And with her personage, her tall personage,",0.2124,-0.1044
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.308,"Her height, forsooth, she hath prevailed with him.",0.0668,0.0232
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.309,And are you grown so high in his esteem,0.16319999999999998,-0.0536
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.310,Because I am so dwarfish and so low?,-0.2166,-0.2556
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.311,"How low am I, thou painted maypole? Speak!",0.1592857142857143,-0.04042857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.312,How low am I? I am not yet so low,-0.13866666666666666,-0.18666666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.313,But that my nails can reach unto thine eyes.,0.21366666666666667,-0.06583333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.314,"I pray you, though you mock me, gentlemen,",0.2395,-0.1815
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.315,Let her not hurt me. I was never curst;,-0.372,0.009250000000000012
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.316,I have no gift at all in shrewishness.,0.3185,-0.036000000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.317,I am a right maid for my cowardice.,-0.0884,-0.0812
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.318,"Let her not strike me. You perhaps may think,",0.07519999999999998,-0.1206
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.319,"Because she is something lower than myself,",-0.0692,-0.10659999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.320,That I can match her.,0.17400000000000002,-0.019000000000000013
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.321,"“ Lower”? Hark, again!",-0.09999999999999999,-0.15066666666666664
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.322,"Good Hermia, do not be so bitter with me.",0.19840000000000002,-0.08680000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.323,"I evermore did love you, Hermia,",0.45,0.30033333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.324,"Did ever keep your counsels, never wronged you—",-0.009500000000000008,0.02175000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.325,"Save that, in love unto Demetrius,",0.512,0.09633333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.326,I told him of your stealth unto this wood.,-0.009714285714285715,-0.19285714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.327,"He followed you; for love, I followed him.",0.40175,0.0835
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.328,But he hath chid me hence and threatened me,-0.05700000000000001,0.1712
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.329,"To strike me, spurn me, nay, to kill me too.",-0.3332857142857143,0.25014285714285717
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.330,"And now, so you will let me quiet go,",0.18000000000000002,-0.2668333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.331,To Athens will I bear my folly back,-0.0928,0.06560000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.332,And follow you no further. Let me go.,0.015600000000000006,-0.10200000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.333,You see how simple and how fond I am.,0.1922857142857143,-0.14257142857142857
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.334,"Why, get you gone. Who is ’t that hinders you?",0.0128,0.0784
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.335,A foolish heart that I leave here behind.,0.012333333333333335,-0.18516666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.336,"What, with Lysander?",0.0,0.023
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.337,With Demetrius.,0.0,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.338,"Be not afraid. She shall not harm thee, Helena.",-0.29419999999999996,-0.128
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.339,"No, sir, she shall not, though you take her part.",0.23959999999999998,-0.1976
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.340,"O, when she is angry, she is keen and shrewd.",-0.0011428571428571419,0.20628571428571427
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.341,"She was a vixen when she went to school,",0.044000000000000004,0.08916666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.342,"And though she be but little, she is fierce.",-0.053714285714285714,-0.06371428571428572
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.343,“ Little” again? Nothing but “ low” and “ little”?,-0.18642857142857142,-0.42342857142857143
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.344,Why will you suffer her to flout me thus?,-0.1845,0.3283333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.345,Let me come to her.,-0.029333333333333333,-0.23866666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.346,"Get you gone, you dwarf,",-0.06533333333333334,-0.224
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.347,"You minimus of hind’ring knotgrass made,",0.07999999999999999,0.20225
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.348,"You bead, you acorn—",0.04,-0.414
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.349,You are too officious,-0.22233333333333336,0.22233333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.350,In her behalf that scorns your services.,0.043333333333333335,-0.044333333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.351,Let her alone. Speak not of Helena.,0.012500000000000004,-0.24400000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.352,Take not her part. For if thou dost intend,0.2532857142857143,-0.039142857142857146
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.353,"Never so little show of love to her,",0.10766666666666665,0.0040000000000000036
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.354,Thou shalt aby it.,-0.0575,-0.0945
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.355,Now she holds me not.,0.226,-0.164
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.356,"Now follow, if thou dar’st, to try whose right,",0.11424999999999999,-0.057
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.357,"Of thine or mine, is most in Helena.",0.21799999999999997,-0.0328
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.358,"“ Follow”? Nay, I’ll go with thee, cheek by jowl.",-0.029624999999999995,-0.1865
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.359,"You, mistress, all this coil is long of you.",0.028142857142857143,-0.0022857142857142876
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.360,"Nay, go not back.",-0.13866666666666666,-0.2773333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.361,"I will not trust you, I,",0.5860000000000001,-0.045
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.362,Nor longer stay in your curst company.,0.2635,-0.161
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.363,Your hands than mine are quicker for a fray.,0.1115,0.1375
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.364,"My legs are longer though, to run away.",-0.06485714285714285,0.008571428571428568
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.365,I am amazed and know not what to say.,0.18057142857142858,-0.007714285714285711
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.423,"Where art thou, proud Demetrius? Speak thou now.",0.31314285714285717,-0.014285714285714287
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.425,I will be with thee straight.,0.184,-0.326
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.428,"Lysander, speak again.",0.21700000000000003,-0.05
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.429,"Thou runaway, thou coward, art thou fled?",-0.16885714285714287,0.074
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.430,Speak! In some bush? Where dost thou hide thy head?,0.11987500000000001,-0.07450000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.438,"Yea, art thou there?",0.2815,-0.114
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.440,He goes before me and still dares me on.,0.10933333333333334,-0.09233333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.441,"When I come where he calls, then he is gone.",0.12000000000000001,-0.12666666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.442,The villain is much lighter-heeled than I.,-0.008750000000000008,0.11275
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.443,"I followed fast, but faster he did fly,",0.3215,0.2941666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.444,"That fallen am I in dark uneven way,",-0.2788,-0.1326
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.445,"And here will rest me. Come, thou gentle day,",0.32975,-0.2585
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.446,"For if but once thou show me thy gray light,",0.04475,-0.11324999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,LYSANDER,3.2.447,I’ll find Demetrius and revenge this spite.,-0.1664,0.238
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.449,"Abide me, if thou dar’st, for well I wot",0.21833333333333335,-0.09849999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.450,"Thou runn’st before me, shifting every place,",0.036,-0.16
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.451,And dar’st not stand nor look me in the face.,0.195,-0.287
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.452,Where art thou now?,0.2125,-0.11100000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.454,"Nay, then, thou mock’st me. Thou shalt buy this dear",0.07888888888888888,0.022000000000000006
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.456,If ever I thy face by daylight see.,0.2284,-0.2552
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.457,Now go thy way. Faintness constraineth me,-0.11525,-0.34975
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.458,To measure out my length on this cold bed.,-0.01325,-0.1515
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,DEMETRIUS,3.2.459,By day’s approach look to be visited.,0.24,-0.22333333333333336
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.460,"O weary night, O long and tedious night,",-0.16183333333333333,-0.22266666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.461,"Abate thy hours! Shine, comforts, from the east,",0.054499999999999986,-0.007499999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.462,That I may back to Athens by daylight,0.169,-0.13849999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.463,From these that my poor company detest.,-0.08116666666666665,0.0405
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.464,"And sleep, that sometimes shuts up sorrow’s eye,",0.039,-0.1735
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HELENA,3.2.465,Steal me awhile from mine own company.,0.10433333333333335,-0.05533333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.471,"Never so weary, never so in woe,",-0.466,-0.1425
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.472,"Bedabbled with the dew and torn with briers,",-0.0972,-0.086
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.473,"I can no further crawl, no further go.",0.0084,-0.13440000000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.474,My legs can keep no pace with my desires.,0.2081666666666667,-0.06766666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.475,Here will I rest me till the break of day.,0.29942857142857143,-0.304
+a-midsummer-nights-dream,A Midsummer Night's Dream,3,2,HERMIA,3.2.476,Heavens shield Lysander if they mean a fray!,0.030999999999999996,-0.115
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.146,"Pardon, my lord.",0.16999999999999998,-0.26
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.152,"My lord, I shall reply amazèdly,",0.26,-0.332
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.153,"Half sleep, half waking. But as yet, I swear,",0.09142857142857143,-0.23714285714285716
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.154,I cannot truly say how I came here.,0.015999999999999993,-0.1252
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.155,"But, as I think— for truly would I speak,",0.18133333333333335,-0.06933333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.156,"And now I do bethink me, so it is:",0.11320000000000001,-0.06999999999999999
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.157,I came with Hermia hither. Our intent,0.053200000000000004,0.0622
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.158,"Was to be gone from Athens, where we might,",0.04175000000000001,0.029624999999999985
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.159,Without the peril of the Athenian law—,-0.229,0.15749999999999997
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.167,"My lord, fair Helen told me of their stealth,",0.13399999999999998,-0.15766666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.168,"Of this their purpose hither to this wood,",0.0735,-0.031125
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.169,"And I in fury hither followed them,",-0.219,0.27075
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.170,Fair Helena in fancy following me.,0.6659999999999999,0.22999999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.171,"But, my good lord, I wot not by what power",0.22714285714285715,-0.03771428571428571
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.172,"( But by some power it is) my love to Hermia,",0.17925,0.04900000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.173,"Melted as the snow, seems to me now",0.14,-0.10950000000000001
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.174,As the remembrance of an idle gaud,-0.004500000000000004,-0.2915
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.175,"Which in my childhood I did dote upon,",0.2718,-0.0742
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.176,"And all the faith, the virtue of my heart,",0.35200000000000004,-0.11233333333333334
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.177,"The object and the pleasure of mine eye,",0.22966666666666669,-0.07366666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.178,"Is only Helena. To her, my lord,",0.059,-0.0865
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.179,Was I betrothed ere I saw Hermia.,0.06400000000000002,-0.029249999999999998
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.180,But like a sickness did I loathe this food.,-0.05857142857142859,0.127
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.181,"But, as in health, come to my natural taste,",0.31999999999999995,-0.22285714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.182,"Now I do wish it, love it, long for it,",0.23833333333333334,-0.07866666666666665
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.183,And will forevermore be true to it.,0.3162857142857143,-0.18057142857142858
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.194,"These things seem small and undistinguishable,",-0.044833333333333336,-0.4081666666666666
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.195,Like far-off mountains turnèd into clouds.,0.12985714285714287,-0.23514285714285713
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HERMIA,4.1.196,"Methinks I see these things with parted eye,",0.06166666666666667,-0.18316666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HERMIA,4.1.197,When everything seems double.,0.118,-0.08133333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HELENA,4.1.198,So methinks.,0.0,0.333
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HELENA,4.1.199,"And I have found Demetrius like a jewel,",0.4544,-0.0896
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HELENA,4.1.200,Mine own and not mine own.,0.28159999999999996,-0.2048
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.201,Are you sure,0.224,-0.23
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.202,That we are awake? It seems to me,0.10016666666666667,0.025000000000000005
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.203,"That yet we sleep, we dream. Do not you think",0.3215,-0.09662500000000002
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.204,The Duke was here and bid us follow him?,0.21987500000000001,-0.015625
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HERMIA,4.1.205,"Yea, and my father.",0.3753333333333333,-0.17
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,HELENA,4.1.206,And Hippolyta.,0.0,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,LYSANDER,4.1.207,And he did bid us follow to the temple.,0.25275000000000003,0.035375000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.208,"Why, then, we are awake. Let’s follow him,",0.098625,0.09825
+a-midsummer-nights-dream,A Midsummer Night's Dream,4,1,DEMETRIUS,4.1.209,And by the way let us recount our dreams.,0.104375,-0.13375
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,5.1.32,More than to us,0.3333333333333333,0.0
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,5.1.33,"Wait in your royal walks, your board, your bed!",0.06171428571428571,-0.2785714285714286
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,"He hath rid his prologue like a rough colt; he knows not the stop. A good moral, my lord: it is not enough to speak, but to speak true.",0.18085714285714286,-0.061714285714285715
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"No wonder, my lord. One lion may when many asses do.",0.2871428571428571,-0.020571428571428563
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"It is the wittiest partition that ever I heard discourse, my lord.",0.06942857142857142,-0.09442857142857142
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"No remedy, my lord, when walls are so willful to hear without warning.",0.008666666666666663,-0.033999999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"The very best at a beast, my lord, that e’er I saw.",0.04357142857142858,0.04471428571428572
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,This lion is a very fox for his valor.,0.07414285714285715,0.061142857142857145
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"Not so, my lord, for his valor cannot carry his discretion, and the fox carries the goose.",0.041400000000000006,-0.1065
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,He should have worn the horns on his head.,0.16133333333333333,-0.058499999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"He dares not come there for the candle, for you see, it is already in snuff.",0.07790909090909091,-0.19363636363636363
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,"Proceed, Moon.",0.402,-0.137
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"Why, all these should be in the lanthorn, for all these are in the moon. But silence. Here comes Thisbe.",0.06792307692307692,-0.07876923076923077
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"Well roared, Lion.",0.532,0.0875
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,And then came Pyramus.,0.05533333333333334,0.005333333333333333
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,And so the lion vanished.,-0.17333333333333334,0.18866666666666668
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"No die, but an ace for him, for he is but one.",0.004300000000000003,0.007600000000000004
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,"Less than an ace, man, for he is dead, he is nothing.",-0.02122222222222223,-0.18333333333333332
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"A mote will turn the balance, which Pyramus, which Thisbe, is the better: he for a man, God warrant us; she for a woman, God bless us.",0.28394117647058825,-0.09423529411764706
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,LYSANDER,,She hath spied him already with those sweet eyes.,0.028250000000000004,-0.030624999999999996
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"And thus she means, videlicet—",0.07666666666666667,-0.08466666666666667
+a-midsummer-nights-dream,A Midsummer Night's Dream,5,1,DEMETRIUS,,"Ay, and Wall too.",-0.0415,-0.0965
