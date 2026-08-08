@@ -176,16 +176,59 @@ function drawPotionInterval() {
 
   const start = xForIndex(affected[0].start);
   const end = xForIndex(affected[affected.length - 1].end);
+  const center = (start + end) / 2;
+  const spellHeight = plot.bottom + 22;
+
+  push();
+  const veil = drawingContext.createLinearGradient(start, 0, end, 0);
+  veil.addColorStop(0, "rgba(194, 154, 211, 0.08)");
+  veil.addColorStop(0.18, "rgba(205, 166, 218, 0.18)");
+  veil.addColorStop(0.5, "rgba(226, 179, 211, 0.14)");
+  veil.addColorStop(0.82, "rgba(205, 166, 218, 0.18)");
+  veil.addColorStop(1, "rgba(194, 154, 211, 0.08)");
+  drawingContext.fillStyle = veil;
   noStroke();
-  fill(176, 158, 207, 18);
-  rect(start, 0, end - start, plot.bottom + 22);
-  fill(204, 193, 224, 140);
-  textFont("Cormorant Garamond");
-  textStyle(ITALIC);
-  textSize(13);
-  textAlign(CENTER, TOP);
-  text("under the flower’s spell", (start + end) / 2, 25);
+  rect(start, 0, end - start, spellHeight);
+
+  drawingContext.setLineDash([3, 6]);
+  stroke(231, 191, 222, 105);
+  strokeWeight(1);
+  line(start, 0, start, spellHeight);
+  line(end, 0, end, spellHeight);
+  drawingContext.setLineDash([]);
+
+  stroke(229, 193, 220, 22);
+  strokeWeight(9);
+  line(start, 0, start, spellHeight);
+  line(end, 0, end, spellHeight);
+
+  randomSeed(27);
+  noStroke();
+  for (let i = 0; i < 28; i += 1) {
+    const x = random(start + 8, end - 8);
+    const y = random(62, plot.bottom - 8);
+    const pulse = 0.55 + 0.45 * sin(frameCount * 0.018 + i * 1.9);
+    fill(240, 208, 188, 18 + pulse * 30);
+    ellipse(x, y, 2 + pulse * 2.5, 1.2 + pulse);
+  }
+
+  const labelWidth = min(292, max(190, end - start - 28));
+  noStroke();
+  fill(36, 63, 48, 235);
+  rect(center - labelWidth / 2, 13, labelWidth, 34, 17);
+  stroke(228, 194, 215, 115);
+  strokeWeight(1);
+  noFill();
+  rect(center - labelWidth / 2, 13, labelWidth, 34, 17);
+
+  noStroke();
+  fill(243, 215, 209, 235);
+  textFont("DM Mono");
   textStyle(NORMAL);
+  textSize(9);
+  textAlign(CENTER, CENTER);
+  text("✿  UNDER THE FLOWER’S SPELL  ✿", center, 30);
+  pop();
 }
 
 function drawSceneGrid() {
