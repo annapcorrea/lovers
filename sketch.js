@@ -69,6 +69,7 @@ function finiteNumber(value) {
 function draw() {
   updatePlot();
   drawNight();
+  drawBotanicals();
   drawPotionInterval();
   drawSceneGrid();
   drawLoverThreads();
@@ -121,6 +122,48 @@ function drawNight() {
     fill(239, 231, 163, random(8, 25) * pulse);
     circle(x, y, random(0.5, 1.6));
   }
+}
+
+function drawBotanicals() {
+  const sway = sin(frameCount * 0.008) * 3;
+  noFill();
+  stroke(153, 202, 153, 30);
+  strokeWeight(1);
+
+  bezier(18, height, 28 + sway, height * 0.7, 9 - sway, height * 0.35, 46, 38);
+  bezier(width - 8, height, width - 36 - sway, height * 0.72, width - 13, height * 0.4, width - 49, 70);
+
+  const stems = [
+    { side: 1, x: 24, positions: [0.24, 0.39, 0.56, 0.72, 0.86] },
+    { side: -1, x: width - 23, positions: [0.2, 0.34, 0.51, 0.68, 0.82] },
+  ];
+
+  stems.forEach((stem, stemIndex) => {
+    stem.positions.forEach((position, leafIndex) => {
+      const y = height * position;
+      const lean = stem.side * (8 + (leafIndex % 2) * 5);
+      push();
+      translate(stem.x + sway * (position - 0.5), y);
+      rotate(lean * 0.045);
+      noStroke();
+      fill(166, 210, 158, 18 + leafIndex * 2);
+      ellipse(lean, 0, 24, 8);
+      fill(217, 230, 174, 11);
+      ellipse(-lean * 0.65, 12, 18, 6);
+      pop();
+    });
+
+    const flowerY = stemIndex === 0 ? height * 0.31 : height * 0.58;
+    const flowerX = stemIndex === 0 ? 25 + sway : width - 23 - sway;
+    noStroke();
+    for (let petal = 0; petal < 5; petal += 1) {
+      const angle = (TWO_PI * petal) / 5 + frameCount * 0.0008;
+      fill(stemIndex === 0 ? color(241, 137, 148, 45) : color(242, 220, 152, 42));
+      ellipse(flowerX + cos(angle) * 6, flowerY + sin(angle) * 6, 7, 4);
+    }
+    fill(244, 222, 151, 80);
+    circle(flowerX, flowerY, 3);
+  });
 }
 
 function drawPotionInterval() {

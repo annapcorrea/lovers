@@ -15,6 +15,15 @@
 }
 
 html,
+body,
+button,
+.metric,
+#canvas-wrap,
+#canvas-wrap canvas {
+  cursor: url("flower-cursor.svg") 16 16, auto !important;
+}
+
+html,
 body {
   margin: 0;
   min-height: 100%;
@@ -48,11 +57,30 @@ main {
 }
 
 .masthead {
+  position: relative;
   display: grid;
   grid-template-columns: 1.3fr 0.7fr;
   gap: 48px;
   align-items: end;
-  margin-bottom: 24px;
+  min-height: 190px;
+  margin-bottom: 30px;
+  padding: 18px 4px 0;
+}
+
+.masthead::before {
+  position: absolute;
+  top: -16px;
+  right: 8%;
+  z-index: -1;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(225, 235, 182, 0.25);
+  border-radius: 50%;
+  content: "";
+  background: rgba(217, 228, 174, 0.05);
+  box-shadow:
+    0 0 55px rgba(208, 229, 172, 0.08),
+    inset -24px -8px 0 rgba(16, 38, 31, 0.75);
 }
 
 .eyebrow,
@@ -69,28 +97,44 @@ button {
 }
 
 .eyebrow {
-  margin: 0 0 7px;
+  margin: 0 0 12px 4px;
   color: #a8d9b4;
 }
 
 h1 {
+  position: relative;
   margin: 0;
-  font-size: clamp(44px, 5.5vw, 82px);
+  width: max-content;
+  font-size: clamp(55px, 6.8vw, 102px);
   font-weight: 400;
-  line-height: 0.88;
+  line-height: 0.72;
   letter-spacing: -0.04em;
 }
 
 h1 em {
+  display: block;
+  margin: 0.2em 0 0 1.08em;
   color: #b9d7b7;
   font-weight: 400;
 }
 
+h1::after {
+  position: absolute;
+  right: -64px;
+  bottom: -24px;
+  width: 180px;
+  height: 35px;
+  border-top: 1px solid rgba(226, 218, 157, 0.4);
+  border-radius: 50%;
+  content: "";
+  transform: rotate(-5deg);
+}
+
 .intro {
   max-width: 480px;
-  margin: 0;
+  margin: 0 0 10px;
   color: #b8ccb8;
-  font-size: 19px;
+  font-size: 21px;
   font-style: italic;
   line-height: 1.45;
 }
@@ -107,7 +151,6 @@ h1 em {
 #canvas-wrap {
   height: min(67vh, 720px);
   min-height: 510px;
-  cursor: crosshair;
 }
 
 #canvas-wrap canvas {
@@ -116,39 +159,69 @@ h1 em {
 
 #quote-card {
   position: relative;
+  z-index: 3;
   display: grid;
-  grid-template-columns: minmax(145px, 0.7fr) minmax(300px, 2fr) auto;
+  grid-template-columns: minmax(130px, 0.65fr) minmax(300px, 2fr) auto;
   gap: 32px;
   align-items: center;
   width: 100%;
-  min-height: 96px;
-  padding: 15px 28px;
-  border-bottom: 1px solid rgba(205, 228, 190, 0.12);
+  min-height: 112px;
+  padding: 20px 34px 20px 52px;
+  border-top: 1px solid rgba(215, 232, 188, 0.18);
+  border-bottom: 1px solid rgba(215, 232, 188, 0.12);
+  color: #dce8c9;
   background:
-    linear-gradient(90deg, rgba(118, 166, 125, 0.1), transparent 45%),
-    rgba(22, 55, 41, 0.52);
+    radial-gradient(circle at 16% 0%, rgba(175, 211, 159, 0.1), transparent 28%),
+    linear-gradient(97deg, rgba(25, 62, 44, 0.96), rgba(35, 72, 51, 0.93) 52%, rgba(20, 54, 39, 0.96));
+  box-shadow:
+    inset 0 1px rgba(232, 239, 197, 0.08),
+    0 8px 30px rgba(4, 25, 16, 0.18);
   transition: border-color 180ms ease;
+}
+
+#quote-card::before {
+  position: absolute;
+  top: 7px;
+  left: 13px;
+  color: rgba(207, 226, 178, 0.18);
+  content: "“";
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 82px;
+  font-style: italic;
+  line-height: 1;
+}
+
+#quote-card::after {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  width: 95px;
+  height: 28px;
+  border-bottom: 1px solid rgba(205, 224, 176, 0.18);
+  border-radius: 50%;
+  content: "";
+  transform: rotate(-4deg);
 }
 
 .quote-values {
   display: flex;
-  color: #87a994;
+  color: #92ad95;
 }
 
 .quote-meta {
   display: grid;
   gap: 7px;
-  color: #87a994;
+  color: #92ad95;
 }
 
 #quote-speaker {
-  color: #bfe3b8;
+  color: #b9dba9;
 }
 
 blockquote {
   margin: 0;
-  color: #f1efcf;
-  font-size: clamp(19px, 1.7vw, 25px);
+  color: #f0edcf;
+  font-size: clamp(21px, 1.9vw, 28px);
   font-style: italic;
   line-height: 1.15;
 }
@@ -161,14 +234,64 @@ blockquote {
 }
 
 .quote-values b {
-  color: #c8dec8;
+  color: #d7e2bd;
   font-weight: 400;
+}
+
+.metric {
+  position: relative;
+  outline: none;
+}
+
+.metric i {
+  display: inline-grid;
+  width: 14px;
+  height: 14px;
+  margin: 0 3px;
+  place-items: center;
+  border: 1px solid rgba(190, 218, 177, 0.3);
+  border-radius: 50%;
+  color: #b8d2af;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 11px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.metric-tooltip {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 13px);
+  right: 0;
+  width: 245px;
+  padding: 11px 13px;
+  border: 1px solid rgba(200, 225, 195, 0.2);
+  color: #e9ecd0;
+  background: rgba(13, 39, 29, 0.96);
+  box-shadow: 0 10px 30px rgba(4, 21, 14, 0.3);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0;
+  line-height: 1.25;
+  text-transform: none;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.metric:hover .metric-tooltip,
+.metric:focus .metric-tooltip {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .controls {
   display: flex;
-  min-height: 62px;
-  background: rgba(16, 44, 33, 0.72);
+  min-height: 72px;
+  border-top: 1px solid rgba(207, 224, 185, 0.1);
+  background: rgba(13, 39, 29, 0.76);
 }
 
 .control-group {
@@ -185,12 +308,16 @@ blockquote {
 }
 
 button {
+  position: relative;
   padding: 8px 10px;
   border: 0;
-  border-bottom: 1px solid transparent;
   color: #8eaa96;
   background: transparent;
-  cursor: pointer;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  text-transform: none;
   transition: color 150ms ease, background 150ms ease;
 }
 
@@ -200,8 +327,17 @@ button:hover {
 
 button.active {
   color: var(--ink);
-  border-bottom-color: #e8c98e;
   background: transparent;
+}
+
+button.active::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  color: #f08b93;
+  content: "•";
+  font-size: 16px;
+  transform: translate(-3px, -53%);
 }
 
 #play-button {
@@ -211,6 +347,7 @@ button.active {
   margin-left: auto;
   padding-inline: 24px;
   color: #d7dba6;
+  font-size: 16px;
 }
 
 #play-icon {
@@ -242,6 +379,24 @@ footer {
   .masthead {
     grid-template-columns: 1fr;
     gap: 18px;
+    min-height: 145px;
+    margin-bottom: 20px;
+  }
+
+  .masthead::before {
+    right: 2%;
+    width: 105px;
+    height: 105px;
+  }
+
+  h1 {
+    width: auto;
+    font-size: clamp(48px, 14vw, 74px);
+  }
+
+  h1::after {
+    right: 5%;
+    width: 120px;
   }
 
   .intro {
@@ -252,7 +407,7 @@ footer {
     grid-template-columns: 1fr;
     gap: 10px;
     min-height: 0;
-    padding: 16px 20px;
+    padding: 18px 22px 16px 40px;
   }
 
   blockquote {
