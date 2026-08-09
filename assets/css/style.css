@@ -149,12 +149,109 @@ h1::after {
 }
 
 #canvas-wrap {
-  height: min(67vh, 720px);
-  min-height: 510px;
+  height: min(58vh, 640px);
+  min-height: 470px;
 }
 
 #canvas-wrap canvas {
   display: block;
+}
+
+.story-arc {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-bottom: 1px solid rgba(205, 228, 190, 0.12);
+  background: rgba(16, 44, 33, 0.55);
+}
+
+.beat-button {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px 16px;
+  border: 0;
+  border-right: 1px solid rgba(202, 228, 198, 0.1);
+  color: #8eaa96;
+  background: transparent;
+  text-align: left;
+  cursor: inherit;
+  transition: color 160ms ease, background 160ms ease;
+}
+
+.beat-button:last-child {
+  border-right: 0;
+}
+
+.beat-button:hover,
+.beat-button.active {
+  color: var(--ink);
+  background: rgba(175, 211, 159, 0.06);
+}
+
+.beat-button.active {
+  box-shadow: inset 0 -2px 0 #e8c98e;
+}
+
+.beat-button.active::before {
+  display: none;
+}
+
+.beat-act {
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  font-style: normal;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #789685;
+}
+
+.beat-button.active .beat-act {
+  color: #d7dba6;
+}
+
+.beat-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.15;
+}
+
+#insight-panel {
+  display: grid;
+  gap: 8px;
+  padding: 18px 28px 20px;
+  border-top: 1px solid rgba(205, 228, 190, 0.12);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(175, 211, 159, 0.08), transparent 40%),
+    rgba(18, 48, 36, 0.72);
+}
+
+.insight-kicker {
+  margin: 0;
+  color: #789685;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#insight-chapter {
+  margin: 0;
+  color: #f0edcf;
+  font-size: clamp(18px, 1.6vw, 24px);
+  font-style: italic;
+  line-height: 1.2;
+}
+
+#insight-finding {
+  margin: 0;
+  max-width: 62rem;
+  color: #a9c7b0;
+  font-size: 15px;
+  line-height: 1.45;
 }
 
 #quote-card {
@@ -307,6 +404,15 @@ blockquote {
   color: #789685;
 }
 
+.encoding-hint {
+  color: #a9c7b0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
 button {
   position: relative;
   padding: 8px 10px;
@@ -416,6 +522,23 @@ footer {
 
   .quote-values {
     display: none;
+  }
+
+  .story-arc {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .beat-button:nth-child(2) {
+    border-right: 0;
+  }
+
+  .beat-button:nth-child(1),
+  .beat-button:nth-child(2) {
+    border-bottom: 1px solid rgba(202, 228, 198, 0.1);
+  }
+
+  #insight-panel {
+    padding: 16px 20px;
   }
 
   .controls {

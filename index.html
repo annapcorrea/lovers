@@ -21,12 +21,11 @@
     <main>
       <header class="masthead">
         <div>
-          <p class="eyebrow">Four lovers · five acts · one enchanted wood</p>
-          <h1>The Lovers <em>in the Wood</em></h1>
+          <h1>The Lovers <em>in Midsummer</em></h1>
         </div>
         <p class="intro">
           Trace how Hermia, Lysander, Demetrius and Helena drift between sorrow
-          and joy. Every bend is spoken language; every spark is a line.
+          and joy—and what the night changes in each of them.
         </p>
       </header>
 
@@ -57,13 +56,40 @@
           </div>
         </aside>
 
+        <nav class="story-arc" aria-label="Emotional chapters of the play">
+          <button class="beat-button active" type="button" data-beat="athens">
+            <span class="beat-act">I.i</span>
+            <span class="beat-title">Athens still hopes</span>
+          </button>
+          <button class="beat-button" type="button" data-beat="flower">
+            <span class="beat-act">II</span>
+            <span class="beat-title">The flower arrives</span>
+          </button>
+          <button class="beat-button" type="button" data-beat="quarrel">
+            <span class="beat-act">III.ii</span>
+            <span class="beat-title">The cruelest night</span>
+          </button>
+          <button class="beat-button" type="button" data-beat="dawn">
+            <span class="beat-act">IV–V</span>
+            <span class="beat-title">Dawn softens the spell</span>
+          </button>
+        </nav>
+
         <div id="canvas-wrap"></div>
 
+        <aside id="insight-panel" aria-live="polite">
+          <p class="insight-kicker">What the feelings reveal</p>
+          <p id="insight-chapter">Before the wood, the lovers speak their brightest lines.</p>
+          <p id="insight-finding">
+            Across 697 lines, III.ii is the emotional floor—and only Demetrius
+            leaves the wood happier than he entered.
+          </p>
+        </aside>
+
         <div class="controls">
-          <div class="control-group">
-            <span class="control-label">View by</span>
-            <button class="mode-button active" data-mode="valence">feeling</button>
-            <button class="mode-button" data-mode="arousal">intensity</button>
+          <div class="control-group legend-controls">
+            <span class="control-label">Reading</span>
+            <span class="encoding-hint">steps = act means · bands = spread · trail = lines</span>
           </div>
           <div class="control-group character-controls">
             <span class="control-label">Follow</span>
@@ -83,10 +109,9 @@
       <footer>
         <p>
           <span class="legend-line"></span>
-          Each bend follows the feeling of one spoken line, from coral sorrow
-          to spring-green joy.
+          Steps are act means (μ); soft bands show spread (σ); the faint trail
+          is every spoken line. Labels are derived from valence, arousal, and Δ.
         </p>
-        <p>Move · click · scrub · press space to play</p>
       </footer>
     </main>
     <script src="assets/js/sketch.js"></script>

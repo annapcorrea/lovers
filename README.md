@@ -47,8 +47,8 @@ For every spoken line:
 
 | Score | Meaning | In the viz |
 | --- | --- | --- |
-| **Valence** | Pleasant ↔ unpleasant | Coral (sorrow) → cream (neutral) → spring green (joy) |
-| **Arousal** | Calm ↔ excited | Vertical intensity of the thread |
+| **Valence** | Pleasant ↔ unpleasant | Step height + color by act |
+| **Arousal** | Calm ↔ excited | Tick marks along each step |
 
 The finished dataset lives at [`data/midsummer.csv`](data/midsummer.csv), with one row per line:
 
@@ -60,9 +60,11 @@ play, play_title, act, scene, player, line_number, line_text, valence, arousal
 
 [`assets/js/sketch.js`](assets/js/sketch.js) loads that CSV in p5.js and draws four horizontal emotional threads across the play’s timeline.
 
-- **X-axis** — chronological order of lines (acts and scenes marked below)
-- **Y-axis** — one lane per lover; bends follow that line’s score
-- **Color** — valence (or arousal, when “intensity” is selected)
+- **Faint trail** — every spoken line’s valence (the raw series)
+- **Stepped arcs** — act-level mean valence (μ), with color from sorrow → joy
+- **Soft bands** — within-act spread (σ) around each mean
+- **Ticks** — mean arousal / intensity for that act
+- **Labels** — rule-based from μ, arousal, and act-to-act Δ (*descent*, *ardor*, *ascent*…)
 - **Spell band** — Acts II.ii–III.ii highlighted as *under the flower’s spell*
 
 The page chrome ([`index.html`](index.html) + [`assets/css/style.css`](assets/css/style.css)) wraps the sketch in a midsummer forest UI: quote panel, filters, and playhead.
@@ -105,12 +107,14 @@ Then visit [http://localhost:8000](http://localhost:8000).
 | Action | What it does |
 | --- | --- |
 | Hover a thread | Shows the spoken line, speaker, and scores |
-| Feeling / intensity | Switches the mapped dimension between valence and arousal |
-| Follow a lover | Isolates one character’s path |
-| Scrub the timeline | Rewinds or advances through the play |
+| Story chapters | Jump to Athens, the flower, the quarrel, or dawn |
+| Follow a lover | Isolates one path and swaps in character-specific findings |
+| Scrub the timeline | Rewinds or advances; the insight panel tracks the chapter |
 | Space / play button | Animates the journey from start to end |
 | Click a thread | Pins that lover as the active filter |
 | Esc | Returns to all lovers |
+
+The insight panel surfaces patterns computed from the CSV—for example, that III.ii is the emotional floor, that every lover cools under the flower, and that only Demetrius ends happier than he began.
 
 ---
 

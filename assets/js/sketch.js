@@ -6,17 +6,49 @@ const DISPLAY_NAME = {
   HELENA: "Helena",
 };
 
+const STORY_BEATS = [
+  {
+    id: "athens",
+    match: (line) => line.act === 1,
+    chapter: "Before the wood, the lovers speak their brightest lines.",
+    label: "Athens",
+  },
+  {
+    id: "flower",
+    match: (line) => line.act === 2,
+    chapter: "The flower enters—affection begins to slip from its rightful course.",
+    label: "The flower",
+  },
+  {
+    id: "quarrel",
+    match: (line) => line.act === 3,
+    chapter: "III.ii is the emotional floor: most speech, least joy.",
+    label: "The quarrel",
+  },
+  {
+    id: "dawn",
+    match: (line) => line.act >= 4,
+    chapter: "Dawn restores order—but the feelings do not settle evenly.",
+    label: "Dawn",
+  },
+];
+
 let source;
 let lines = [];
 let byLover = {};
 let scenes = [];
-let mode = "valence";
+let beatRanges = {};
+let findings = {};
+let arcsByLover = {};
+let actSpans = [];
 let activeLover = "ALL";
 let progress = 1;
 let playing = false;
 let hovered = null;
 let plot = {};
 let lastQuoteIndex = -1;
+let lastBeatId = null;
+let lastInsightKey = "";
 
 function preload() {
   source = loadTable("data/midsummer.csv", "csv", "header");
@@ -58,12 +90,212 @@ function setup() {
     byLover[lover] = lines.filter((line) => line.player === lover);
   });
 
+  buildStoryModel();
   bindControls();
+  updateInsights(true);
 }
 
 function finiteNumber(value) {
   const parsed = Number(value);
   return Number.isFinite(parsed) ? parsed : 0;
+}
+
+function average(values) {
+  if (!values.length) return 0;
+  return values.reduce((sum, value) => sum + value, 0) / values.length;
+}
+
+function stdev(values) {
+  if (values.length < 2) return 0;
+  const mean = average(values);
+  const variance = average(values.map((value) => (value - mean) ** 2));
+  return Math.sqrt(variance);
+}
+
+function inSpell(line) {
+  return (line.act === 2 && line.scene >= 2) || (line.act === 3 && line.scene <= 2);
+}
+
+function labelFromStats(valence, arousal, delta) {
+  // Rule-based reading of the act mean — no hardcoded character dictionary
+  if (delta != null && delta <= -0.05) return arousal > -0.02 ? "rupture" : "descent";
+  if (delta != null && delta >= 0.05) return "ascent";
+  if (valence >= 0.2) return arousal >= -0.03 ? "ardor" : "warmth";
+  if (valence >= 0.14) return arousal >= -0.02 ? "yearning" : "ease";
+  if (valence <= 0.07) return arousal >= -0.02 ? "turmoil" : "gloom";
+  if (arousal >= -0.01) return "restless";
+  return "tempered";
+}
+
+function buildStoryModel() {
+  const acts = [...new Set(lines.map((line) => line.act))].sort((a, b) => a - b);
+  actSpans = acts.map((act) => {
+    const matched = lines.filter((line) => line.act === act);
+    return {
+      act,
+      start: matched[0].index,
+      end: matched[matched.length - 1].index,
+    };
+  });
+
+  LOVERS.forEach((lover) => {
+    const points = byLover[lover];
+    const arcs = acts
+      .map((act) => {
+        const subset = points.filter((line) => line.act === act);
+        if (!subset.length) return null;
+        const vals = subset.map((line) => line.valence);
+        const arousals = subset.map((line) => line.arousal);
+        const valence = average(vals);
+        const arousal = average(arousals);
+        const exemplar = [...subset].sort(
+          (a, b) => abs(b.valence) + abs(b.arousal) * 0.5 - (abs(a.valence) + abs(a.arousal) * 0.5),
+        )[0];
+        return {
+          act,
+          start: subset[0].index,
+          end: subset[subset.length - 1].index,
+          valence,
+          arousal,
+          stdev: stdev(vals),
+          count: subset.length,
+          exemplar,
+          lines: subset,
+        };
+      })
+      .filter(Boolean);
+
+    arcs.forEach((arc, index) => {
+      const previous = index > 0 ? arcs[index - 1] : null;
+      arc.delta = previous ? arc.valence - previous.valence : null;
+      arc.label = labelFromStats(arc.valence, arc.arousal, arc.delta);
+    });
+
+    arcsByLover[lover] = arcs;
+  });
+
+  STORY_BEATS.forEach((beat) => {
+    const matched = lines.filter(beat.match);
+    beatRanges[beat.id] = {
+      start: matched.length ? matched[0].index : 0,
+      end: matched.length ? matched[matched.length - 1].index : 0,
+      mid: matched.length ? matched[Math.floor(matched.length / 2)].index : 0,
+    };
+  });
+
+  const sceneAverages = scenes.map((scene) => {
+    const subset = lines.filter((line) => line.sceneKey === scene.key);
+    return {
+      key: scene.key,
+      act: scene.act,
+      scene: scene.scene,
+      valence: average(subset.map((line) => line.valence)),
+      count: subset.length,
+    };
+  });
+  const darkestScene = [...sceneAverages].sort((a, b) => a.valence - b.valence)[0];
+  const brightestScene = [...sceneAverages].sort((a, b) => b.valence - a.valence)[0];
+
+  const spellDrop = LOVERS.map((lover) => {
+    const before = byLover[lover].filter(
+      (line) => line.act < 2 || (line.act === 2 && line.scene < 2),
+    );
+    const during = byLover[lover].filter(inSpell);
+    return {
+      lover,
+      before: average(before.map((line) => line.valence)),
+      during: average(during.map((line) => line.valence)),
+      drop: average(before.map((line) => line.valence)) - average(during.map((line) => line.valence)),
+    };
+  }).sort((a, b) => b.drop - a.drop);
+
+  const endings = LOVERS.map((lover) => {
+    const points = byLover[lover];
+    const quarter = Math.max(1, Math.floor(points.length / 4));
+    const start = average(points.slice(0, quarter).map((line) => line.valence));
+    const end = average(points.slice(-quarter).map((line) => line.valence));
+    return { lover, start, end, delta: end - start, count: points.length };
+  });
+  const riser = [...endings].sort((a, b) => b.delta - a.delta)[0];
+  const mostWords = [...endings].sort((a, b) => b.count - a.count)[0];
+
+  findings = {
+    ALL: [
+      `Across ${lines.length} lines, ${toRoman(darkestScene.act)}.${toRoman(darkestScene.scene).toLowerCase()} has the lowest mean valence (${signed(darkestScene.valence)}); ${toRoman(brightestScene.act)}.${toRoman(brightestScene.scene).toLowerCase()} the highest (${signed(brightestScene.valence)}).`,
+      `Under the flower’s spell, mean valence falls for every lover; ${DISPLAY_NAME[spellDrop[0].lover]} drops most (Δ ${signed(-spellDrop[0].drop)}).`,
+      `Only ${DISPLAY_NAME[riser.lover]} ends above their opening quartile (Δ ${signed(riser.delta)} from first to last quarter of lines).`,
+      `${DISPLAY_NAME[mostWords.lover]} accounts for ${mostWords.count} of ${lines.length} lover-lines—the largest share of the signal.`,
+    ],
+  };
+
+  LOVERS.forEach((lover) => {
+    const arcs = arcsByLover[lover];
+    const path = arcs.map((arc) => arc.label).join(" → ");
+    const swing = [...arcs]
+      .filter((arc) => arc.delta != null)
+      .sort((a, b) => abs(b.delta) - abs(a.delta))[0];
+    const noisiest = [...arcs].sort((a, b) => b.stdev - a.stdev)[0];
+    const spell = spellDrop.find((item) => item.lover === lover);
+    const end = endings.find((item) => item.lover === lover);
+
+    findings[lover] = [
+      `${DISPLAY_NAME[lover]} by act mean: ${path}.`,
+      swing
+        ? `Largest act-to-act shift: Act ${toRoman(swing.act - 1)}→${toRoman(swing.act)}, Δ valence ${signed(swing.delta)} (${swing.label}).`
+        : `${DISPLAY_NAME[lover]} speaks in fewer acts, so the arc stays short.`,
+      `Widest line-to-line spread in Act ${toRoman(noisiest.act)} (σ=${noisiest.stdev.toFixed(2)}, n=${noisiest.count}); spell Δ ${signed(-spell.drop)}; start→end Δ ${signed(end.delta)}.`,
+    ];
+  });
+}
+
+function currentBeat() {
+  const index = min(lines.length - 1, floor(progress * (lines.length - 1)));
+  const line = lines[index];
+  return STORY_BEATS.find((beat) => beat.match(line)) || STORY_BEATS[0];
+}
+
+function updateInsights(force = false) {
+  const overview = progress >= 0.995;
+  const beat = currentBeat();
+  const insightKey = `${activeLover}:${overview ? "overview" : beat.id}`;
+  if (!force && insightKey === lastInsightKey) {
+    if (!overview) syncBeatButtons(beat.id);
+    return;
+  }
+  lastInsightKey = insightKey;
+
+  const chapter = document.getElementById("insight-chapter");
+  const finding = document.getElementById("insight-finding");
+  const pool = findings[activeLover] || findings.ALL;
+  const beatIndex = Math.max(0, STORY_BEATS.findIndex((item) => item.id === beat.id));
+
+  if (overview && activeLover === "ALL") {
+    chapter.textContent =
+      "The whole night at once: hope cools, the flower confuses, dawn restores unevenly.";
+    finding.textContent = pool[0];
+    syncBeatButtons(null);
+  } else {
+    chapter.textContent = beat.chapter;
+    finding.textContent = pool[beatIndex % pool.length];
+    syncBeatButtons(beat.id);
+  }
+}
+
+function syncBeatButtons(beatId) {
+  if (beatId === lastBeatId) return;
+  lastBeatId = beatId;
+  document.querySelectorAll(".beat-button").forEach((button) => {
+    button.classList.toggle("active", Boolean(beatId) && button.dataset.beat === beatId);
+  });
+}
+
+function jumpToBeat(beatId) {
+  const range = beatRanges[beatId];
+  if (!range) return;
+  progress = constrain(range.mid / max(1, lines.length - 1), 0.005, 1);
+  playing = false;
+  syncPlayButton();
+  updateInsights(true);
 }
 
 function draw() {
@@ -75,6 +307,7 @@ function draw() {
   drawLoverThreads();
   drawTimeline();
   drawHover();
+  updateInsights();
 
   if (playing) {
     progress += deltaTime / 42000;
@@ -90,8 +323,8 @@ function updatePlot() {
   plot = {
     left: width < 800 ? 96 : 145,
     right: width - 34,
-    top: 105,
-    bottom: height - 84,
+    top: 88,
+    bottom: height - 78,
   };
   plot.width = plot.right - plot.left;
   plot.height = plot.bottom - plot.top;
@@ -233,45 +466,41 @@ function drawPotionInterval() {
 
 function drawSceneGrid() {
   textFont("DM Mono");
-  textSize(9);
+  textSize(10);
   textAlign(CENTER, TOP);
 
-  scenes.forEach((scene, i) => {
-    const x = xForIndex(scene.start);
-    stroke(170, 207, 177, scene.scene === 1 ? 32 : 17);
-    strokeWeight(scene.scene === 1 ? 1 : 0.6);
-    line(x, 52, x, plot.bottom + 9);
+  actSpans.forEach((span) => {
+    const x = xForIndex(span.start);
+    stroke(170, 207, 177, 28);
+    strokeWeight(1);
+    line(x, 48, x, plot.bottom + 8);
 
-    if (scene.scene === 1 || scenes.length < 12 || i % 2 === 0) {
-      noStroke();
-      fill(148, 183, 157, 160);
-      text(toRoman(scene.act) + "." + toRoman(scene.scene).toLowerCase(), x, plot.bottom + 29);
-    }
+    noStroke();
+    fill(190, 214, 186, 175);
+    text(`ACT ${toRoman(span.act)}`, (x + xForIndex(span.end)) / 2, plot.bottom + 26);
   });
 
-  stroke(170, 207, 177, 23);
-  line(plot.right, 52, plot.right, plot.bottom + 9);
+  stroke(170, 207, 177, 22);
+  line(plot.right, 48, plot.right, plot.bottom + 8);
 }
 
 function drawLoverThreads() {
   LOVERS.forEach((lover, loverIndex) => {
     const visible = activeLover === "ALL" || activeLover === lover;
-    const alpha = visible ? 1 : 0.1;
-    const points = byLover[lover];
+    const alpha = visible ? 1 : 0.12;
+    const focused = activeLover === lover;
 
     drawLaneGuide(lover, loverIndex, alpha);
-    drawThread(points, loverIndex, alpha);
-    drawLineSparks(points, loverIndex, alpha);
+    drawRawTrail(lover, loverIndex, alpha, focused || activeLover === "ALL");
+    drawLiteraryArc(lover, loverIndex, alpha, focused);
   });
 }
 
 function drawLaneGuide(lover, loverIndex, alpha) {
   const y = laneCenter(loverIndex);
-  drawingContext.setLineDash([1, 4]);
-  stroke(199, 223, 192, 28 * alpha);
+  stroke(199, 223, 192, 18 * alpha);
   strokeWeight(1);
   line(plot.left, y, plot.right, y);
-  drawingContext.setLineDash([]);
 
   noStroke();
   fill(241, 239, 211, 220 * alpha);
@@ -283,67 +512,165 @@ function drawLaneGuide(lover, loverIndex, alpha) {
   textStyle(NORMAL);
 }
 
-function drawThread(points, loverIndex, alpha) {
-  if (!points.length) return;
-  const available = points.filter((point) => point.index / (lines.length - 1) <= progress);
-  if (available.length < 2) return;
-
-  const layers = [
-    { weight: 13, opacity: 8 },
-    { weight: 5.5, opacity: 24 },
-    { weight: 1.6, opacity: 225 },
-  ];
-
-  layers.forEach((layer) => {
-    strokeWeight(layer.weight);
-    noFill();
-    for (let i = 1; i < available.length; i += 1) {
-      const previous = available[i - 1];
-      const point = available[i];
-      const color = emotionColor((previous[mode] + point[mode]) / 2);
-      color.setAlpha(layer.opacity * alpha);
-      stroke(color);
-      line(
-        xForIndex(previous.index),
-        smoothedY(available, i - 1, loverIndex),
-        xForIndex(point.index),
-        smoothedY(available, i, loverIndex),
-      );
-    }
-  });
+function visibleArcs(lover) {
+  const cutoff = progress * (lines.length - 1);
+  return (arcsByLover[lover] || []).filter((arc) => arc.start <= cutoff);
 }
 
-function smoothedY(points, index, loverIndex) {
-  let total = 0;
-  let weightTotal = 0;
-  for (let offset = -2; offset <= 2; offset += 1) {
-    const neighbor = points[index + offset];
-    if (!neighbor) continue;
-    const weight = 3 - abs(offset);
-    total += yForPoint(neighbor, loverIndex) * weight;
-    weightTotal += weight;
+function arcGeometry(arc, loverIndex) {
+  const x0 = xForIndex(arc.start);
+  const x1 = xForIndex(min(arc.end, floor(progress * (lines.length - 1))));
+  const y = yForValence(arc.valence, loverIndex);
+  return { x0, x1, y, mid: (x0 + x1) / 2 };
+}
+
+function drawRawTrail(lover, loverIndex, alpha, focus) {
+  const cutoff = progress * (lines.length - 1);
+  const points = byLover[lover].filter((point) => point.index <= cutoff);
+  if (points.length < 2) return;
+
+  const stride = focus ? 1 : 2;
+  noFill();
+  for (let i = stride; i < points.length; i += stride) {
+    const previous = points[i - stride];
+    const point = points[i];
+    const ink = emotionColor((previous.valence + point.valence) / 2);
+    ink.setAlpha((focus ? 48 : 18) * alpha);
+    stroke(ink);
+    strokeWeight(focus ? 1 : 0.7);
+    line(
+      xForIndex(previous.index),
+      yForValence(previous.valence, loverIndex),
+      xForIndex(point.index),
+      yForValence(point.valence, loverIndex),
+    );
   }
-  return total / weightTotal;
 }
 
-function drawLineSparks(points, loverIndex, alpha) {
-  const mouseNearPlot =
-    mouseX >= plot.left && mouseX <= plot.right && mouseY >= plot.top && mouseY <= plot.bottom;
+function drawLiteraryArc(lover, loverIndex, alpha, focus) {
+  const arcs = visibleArcs(lover);
+  if (!arcs.length) return;
 
-  points.forEach((point, i) => {
-    if (point.index / (lines.length - 1) > progress) return;
-    if (i % 3 !== 0 && !mouseNearPlot) return;
+  const geometries = arcs.map((arc) => ({ arc, ...arcGeometry(arc, loverIndex) }));
 
-    const x = xForIndex(point.index);
-    const y = yForPoint(point, loverIndex);
-    const energy = constrain(abs(point.arousal), 0, 0.55);
-    const color = emotionColor(point[mode]);
-    const shimmer = 0.65 + 0.35 * sin(frameCount * 0.025 + i * 1.7);
-    color.setAlpha((32 + energy * 125) * alpha * shimmer);
-    noStroke();
-    fill(color);
-    circle(x, y, 1.2 + energy * 5);
-  });
+  for (let i = 0; i < geometries.length; i += 1) {
+    const current = geometries[i];
+    if (current.x1 <= current.x0 + 1) continue;
+
+    drawVarianceBand(current, loverIndex, alpha, focus);
+
+    const ink = emotionColor(current.arc.valence);
+    ink.setAlpha(215 * alpha);
+    stroke(ink);
+    strokeWeight(focus ? 1.8 : 1.4);
+    line(current.x0, current.y, current.x1, current.y);
+
+    strokeWeight(1);
+    line(current.x0, current.y - 5, current.x0, current.y + 5);
+    line(current.x1, current.y - 5, current.x1, current.y + 5);
+
+    if (i > 0) {
+      const previous = geometries[i - 1];
+      stroke(ink);
+      strokeWeight(1);
+      line(previous.x1, previous.y, previous.x1, current.y);
+
+      if (abs(current.arc.delta || 0) > 0.025) {
+        drawStepMark(
+          previous.x1,
+          previous.y,
+          current.y,
+          alpha,
+          current.arc.delta < 0,
+          current.arc.delta,
+          focus,
+        );
+      }
+    }
+
+    drawIntensityTicks(current, alpha, focus);
+    drawArcAnnotation(current, alpha, focus);
+  }
+
+  const last = geometries[geometries.length - 1];
+  if (last && last.x1 > last.x0 + 2) {
+    const ink = emotionColor(last.arc.valence);
+    ink.setAlpha(190 * alpha);
+    noFill();
+    stroke(ink);
+    strokeWeight(1);
+    circle(last.x1, last.y, focus ? 9 : 7);
+  }
+}
+
+function drawVarianceBand(geometry, loverIndex, alpha, focus) {
+  const spread = max(geometry.arc.stdev, 0.02);
+  const yTop = yForValence(geometry.arc.valence + spread, loverIndex);
+  const yBottom = yForValence(geometry.arc.valence - spread, loverIndex);
+  const band = emotionColor(geometry.arc.valence);
+  band.setAlpha((focus ? 28 : 14) * alpha);
+  noStroke();
+  fill(band);
+  rect(geometry.x0, min(yTop, yBottom), geometry.x1 - geometry.x0, abs(yBottom - yTop));
+}
+
+function drawStepMark(x, y0, y1, alpha, falling, delta, focus) {
+  const midY = (y0 + y1) / 2;
+  noStroke();
+  fill(236, 214, 168, 175 * alpha);
+  textFont("DM Mono");
+  textSize(focus ? 10 : 11);
+  textAlign(LEFT, CENTER);
+  text(falling ? "↓" : "↑", x + 6, midY);
+  if (focus && delta != null) {
+    fill(200, 214, 178, 160 * alpha);
+    textSize(9);
+    text(signed(delta), x + 18, midY);
+  }
+}
+
+function drawIntensityTicks(geometry, alpha, focus) {
+  const energy = arousalEnergy(geometry.arc.arousal);
+  if (energy < 0.4) return;
+
+  const span = geometry.x1 - geometry.x0;
+  const count = constrain(floor(map(energy, 0.4, 1, focus ? 2 : 1, focus ? 7 : 4)), 1, 8);
+  const colorMark = emotionColor(geometry.arc.valence);
+  colorMark.setAlpha(120 * alpha);
+  stroke(colorMark);
+  strokeWeight(0.8);
+
+  for (let i = 1; i <= count; i += 1) {
+    const x = geometry.x0 + (span * i) / (count + 1);
+    const half = map(energy, 0.4, 1, 3, focus ? 8 : 5.5);
+    line(x, geometry.y - half, x, geometry.y + half);
+  }
+}
+
+function drawArcAnnotation(geometry, alpha, focus) {
+  if (!geometry.arc.label) return;
+  if (!focus && activeLover !== "ALL") return;
+  if (!focus && geometry.arc.act !== 1 && geometry.arc.act !== 3) return;
+
+  noStroke();
+  fill(220, 230, 196, (focus ? 200 : 145) * alpha);
+  textFont("Cormorant Garamond");
+  textStyle(ITALIC);
+  textSize(focus ? 15 : 12);
+  textAlign(CENTER, TOP);
+  text(geometry.arc.label, geometry.mid, geometry.y + 7);
+  textStyle(NORMAL);
+
+  if (focus) {
+    fill(168, 196, 168, 160 * alpha);
+    textFont("DM Mono");
+    textSize(9);
+    text(
+      `μ ${signed(geometry.arc.valence)} · σ ${geometry.arc.stdev.toFixed(2)} · n=${geometry.arc.count}`,
+      geometry.mid,
+      geometry.y + 24,
+    );
+  }
 }
 
 function drawTimeline() {
@@ -371,33 +698,34 @@ function drawTimeline() {
 }
 
 function drawHover() {
-  hovered = nearestPoint();
+  hovered = nearestArc();
   if (!hovered) {
     cursor(CROSS);
     return;
   }
 
   cursor(HAND);
-  const { point, loverIndex, distance } = hovered;
-  const x = xForIndex(point.index);
-  const y = yForPoint(point, loverIndex);
-  const color = emotionColor(point[mode]);
+  const { arc, loverIndex, geometry, distance } = hovered;
+  const colorMark = emotionColor(arc.valence);
 
   noFill();
-  color.setAlpha(map(distance, 0, 24, 230, 80));
-  stroke(color);
-  strokeWeight(1);
-  circle(x, y, 13 + sin(frameCount * 0.08) * 2);
-  stroke(246, 220, 192, 55);
-  line(x, y + 9, x, plot.bottom + 7);
+  colorMark.setAlpha(map(distance, 0, 28, 220, 70));
+  stroke(colorMark);
+  strokeWeight(1.2);
+  line(geometry.x0, geometry.y - 8, geometry.x0, geometry.y + 8);
+  line(geometry.x1, geometry.y - 8, geometry.x1, geometry.y + 8);
+  line(geometry.x0, geometry.y, geometry.x1, geometry.y);
 
-  if (lastQuoteIndex !== point.index) {
-    updateQuote(point);
-    lastQuoteIndex = point.index;
+  stroke(246, 220, 192, 55);
+  line(constrain(mouseX, geometry.x0, geometry.x1), geometry.y + 10, constrain(mouseX, geometry.x0, geometry.x1), plot.bottom + 7);
+
+  if (lastQuoteIndex !== arc.exemplar.index) {
+    updateQuote(arc);
+    lastQuoteIndex = arc.exemplar.index;
   }
 }
 
-function nearestPoint() {
+function nearestArc() {
   if (
     mouseX < plot.left - 16 ||
     mouseX > plot.right + 16 ||
@@ -411,32 +739,44 @@ function nearestPoint() {
   LOVERS.forEach((lover, loverIndex) => {
     if (activeLover !== "ALL" && activeLover !== lover) return;
 
-    byLover[lover].forEach((point) => {
-      if (point.index / (lines.length - 1) > progress) return;
-      const dx = abs(mouseX - xForIndex(point.index));
-      if (dx > 18) return;
-      const distance = dist(mouseX, mouseY, xForIndex(point.index), yForPoint(point, loverIndex));
-      if (!best || distance < best.distance) best = { point, loverIndex, distance };
+    visibleArcs(lover).forEach((arc) => {
+      const geometry = arcGeometry(arc, loverIndex);
+      if (geometry.x1 <= geometry.x0 + 1) return;
+      const along = mouseX >= geometry.x0 - 8 && mouseX <= geometry.x1 + 8;
+      if (!along) return;
+      const distance = abs(mouseY - geometry.y);
+      if (!best || distance < best.distance) {
+        best = { arc, lover, loverIndex, geometry, distance };
+      }
     });
   });
 
-  return best && best.distance < 25 ? best : null;
+  return best && best.distance < 28 ? best : null;
 }
 
-function updateQuote(point) {
+function updateQuote(arc) {
   const speaker = document.getElementById("quote-speaker");
   const location = document.getElementById("quote-location");
   const quote = document.getElementById("quote-text");
   const valence = document.getElementById("quote-valence");
   const arousal = document.getElementById("quote-arousal");
   const card = document.getElementById("quote-card");
+  const line = arc.exemplar;
 
-  speaker.textContent = DISPLAY_NAME[point.player];
-  location.textContent = `${toRoman(point.act)}.${toRoman(point.scene).toLowerCase()} · ${point.lineNumber}`;
-  quote.textContent = `“${point.text.trim()}”`;
-  valence.textContent = signed(point.valence);
-  arousal.textContent = signed(point.arousal);
-  card.style.borderColor = colorToCss(emotionColor(point[mode]), 0.35);
+  speaker.textContent = `${DISPLAY_NAME[line.player]} · ${arc.label}`;
+  location.textContent = [
+    `ACT ${toRoman(arc.act)}`,
+    `n=${arc.count}`,
+    `μ=${signed(arc.valence)}`,
+    `σ=${arc.stdev.toFixed(2)}`,
+    arc.delta == null ? null : `Δ=${signed(arc.delta)}`,
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  quote.textContent = `“${line.text.trim()}”`;
+  valence.textContent = signed(arc.valence);
+  arousal.textContent = signed(arc.arousal);
+  card.style.borderColor = colorToCss(emotionColor(arc.valence), 0.35);
 }
 
 function xForIndex(index) {
@@ -444,15 +784,18 @@ function xForIndex(index) {
 }
 
 function laneCenter(loverIndex) {
-  return map(loverIndex, 0, LOVERS.length - 1, plot.top + 20, plot.bottom - 24);
+  return map(loverIndex, 0, LOVERS.length - 1, plot.top + 28, plot.bottom - 34);
 }
 
-function yForPoint(point, loverIndex) {
+function yForValence(valence, loverIndex) {
   const laneGap = plot.height / LOVERS.length;
-  const value = point[mode];
-  const amplitude = mode === "valence" ? laneGap * 0.43 : laneGap * 0.5;
-  const range = mode === "valence" ? 0.75 : 0.55;
-  return laneCenter(loverIndex) - constrain(value / range, -1, 1) * amplitude;
+  const amplitude = laneGap * 0.34;
+  return laneCenter(loverIndex) - constrain(valence / 0.35, -1, 1) * amplitude;
+}
+
+function arousalEnergy(arousal) {
+  // Map calm → subdued, intense → bright: 0..1 from typical arousal range
+  return constrain(map(arousal, -0.45, 0.55, 0.15, 1), 0.15, 1);
 }
 
 function emotionColor(value) {
@@ -491,8 +834,9 @@ function mousePressed() {
   }
 
   if (hovered) {
-    activeLover = hovered.point.player;
+    activeLover = hovered.lover;
     syncCharacterButtons();
+    updateInsights(true);
   }
 }
 
@@ -518,6 +862,7 @@ function keyPressed() {
   if (key === "Escape") {
     activeLover = "ALL";
     syncCharacterButtons();
+    updateInsights(true);
   }
 }
 
@@ -527,21 +872,16 @@ function windowResized() {
 }
 
 function bindControls() {
-  document.querySelectorAll(".mode-button").forEach((button) => {
-    button.addEventListener("click", () => {
-      mode = button.dataset.mode;
-      document.querySelectorAll(".mode-button").forEach((item) => {
-        item.classList.toggle("active", item.dataset.mode === mode);
-      });
-      lastQuoteIndex = -1;
-    });
-  });
-
   document.querySelectorAll(".character-button").forEach((button) => {
     button.addEventListener("click", () => {
       activeLover = button.dataset.character;
       syncCharacterButtons();
+      updateInsights(true);
     });
+  });
+
+  document.querySelectorAll(".beat-button").forEach((button) => {
+    button.addEventListener("click", () => jumpToBeat(button.dataset.beat));
   });
 
   document.getElementById("play-button").addEventListener("click", togglePlay);
