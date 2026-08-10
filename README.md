@@ -79,7 +79,8 @@ the lovers/
 ├── assets/
 │   ├── css/style.css          # Forest UI
 │   ├── js/sketch.js           # p5.js visualization
-│   └── icons/flower-cursor.svg
+│   ├── icons/cursor.png
+│   └── images/back-klimt.jpg
 ├── data/
 │   └── midsummer.csv          # Scored lines for the four lovers
 └── research/

@@ -20,24 +20,27 @@ button,
 .metric,
 #canvas-wrap,
 #canvas-wrap canvas {
-  cursor: url("../icons/flower-cursor.svg") 16 16, auto !important;
+  cursor: url("../icons/cursor.png") 18 18, auto !important;
 }
 
 html,
 body {
   margin: 0;
   min-height: 100%;
-  background: var(--night);
+  background: #1a1420;
 }
 
 body {
   color: var(--ink);
   font-family: "Cormorant Garamond", Georgia, serif;
-  background:
-    radial-gradient(circle at 76% 8%, rgba(183, 220, 184, 0.2), transparent 34rem),
-    radial-gradient(circle at 8% 78%, rgba(131, 190, 151, 0.14), transparent 31rem),
-    radial-gradient(circle at 48% 110%, rgba(220, 231, 177, 0.1), transparent 32rem),
-    var(--night);
+  background-color: #1a1420;
+  background-image:
+    linear-gradient(180deg, rgba(16, 22, 28, 0.55), rgba(12, 28, 22, 0.72)),
+    url("../images/back-klimt.jpg");
+  background-position: center top, center center;
+  background-size: cover, cover;
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat;
 }
 
 body::before {
@@ -46,7 +49,7 @@ body::before {
   z-index: 10;
   pointer-events: none;
   content: "";
-  opacity: 0.11;
+  opacity: 0.08;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E");
 }
 
@@ -144,7 +147,8 @@ h1::after {
   overflow: hidden;
   border-top: 1px solid rgba(205, 228, 190, 0.16);
   border-bottom: 1px solid rgba(205, 228, 190, 0.1);
-  background: rgba(13, 38, 29, 0.5);
+  background: rgba(10, 24, 20, 0.42);
+  backdrop-filter: blur(2px);
   box-shadow: 0 30px 90px rgba(3, 22, 14, 0.22);
 }
 
@@ -155,6 +159,7 @@ h1::after {
 
 #canvas-wrap canvas {
   display: block;
+  background: transparent;
 }
 
 .story-arc {
@@ -162,7 +167,7 @@ h1::after {
   grid-template-columns: repeat(4, 1fr);
   gap: 0;
   border-bottom: 1px solid rgba(205, 228, 190, 0.12);
-  background: rgba(16, 44, 33, 0.55);
+  background: rgba(16, 44, 33, 0.62);
 }
 
 .beat-button {
@@ -225,7 +230,7 @@ h1::after {
   border-top: 1px solid rgba(205, 228, 190, 0.12);
   background:
     radial-gradient(circle at 8% 0%, rgba(175, 211, 159, 0.08), transparent 40%),
-    rgba(18, 48, 36, 0.72);
+    rgba(18, 48, 36, 0.78);
 }
 
 .insight-kicker {

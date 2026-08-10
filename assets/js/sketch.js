@@ -58,8 +58,10 @@ function setup() {
   const holder = document.getElementById("canvas-wrap");
   const canvas = createCanvas(holder.clientWidth, holder.clientHeight);
   canvas.parent(holder);
+  canvas.style("background", "transparent");
   pixelDensity(min(window.devicePixelRatio || 1, 2));
   textFont("Cormorant Garamond");
+  clear();
 
   const sceneMap = new Map();
   for (let i = 0; i < source.getRowCount(); i += 1) {
@@ -331,8 +333,10 @@ function updatePlot() {
 }
 
 function drawNight() {
-  background("#10261f");
+  clear();
   noStroke();
+  fill(12, 28, 24, 168);
+  rect(0, 0, width, height);
 
   for (let i = 0; i < 5; i += 1) {
     const y = map(i, 0, 4, plot.top, plot.bottom);
@@ -343,17 +347,17 @@ function drawNight() {
       [126, 191, 151],
       [186, 218, 184],
     ][i];
-    fill(haze[0], haze[1], haze[2], 7);
+    fill(haze[0], haze[1], haze[2], 5);
     ellipse(plot.left + noise(i * 9.1) * plot.width, y, 470, 260);
   }
 
   randomSeed(13);
-  for (let i = 0; i < 95; i += 1) {
+  for (let i = 0; i < 55; i += 1) {
     const x = random(width);
     const y = random(height);
     const pulse = 0.5 + 0.5 * sin(frameCount * 0.012 + i);
-    fill(239, 231, 163, random(8, 25) * pulse);
-    circle(x, y, random(0.5, 1.6));
+    fill(239, 231, 163, random(5, 14) * pulse);
+    circle(x, y, random(0.5, 1.4));
   }
 }
 
@@ -700,11 +704,9 @@ function drawTimeline() {
 function drawHover() {
   hovered = nearestArc();
   if (!hovered) {
-    cursor(CROSS);
     return;
   }
 
-  cursor(HAND);
   const { arc, loverIndex, geometry, distance } = hovered;
   const colorMark = emotionColor(arc.valence);
 
