@@ -123,4 +123,5 @@ The insight panel surfaces patterns computed from the CSV—for example, that II
 
 - Shakespeare lines: [Shakespeare for NLP — 91k tagged lines (Kaggle)](https://www.kaggle.com/datasets/ismailalshofi/shakespeare-for-nlp-91k-tagged-lines)
 - Emotion lexicon: [NRC VAD Lexicon v2: Norms for Valence, Arousal, and Dominance for over 55k English Terms](https://www.researchgate.net/publication/390354388_NRC_VAD_Lexicon_v2_Norms_for_Valence_Arousal_and_Dominance_for_over_55k_English_Terms) (Saif M. Mohammad)
+- Background painting: Gustav Klimt
 - Drawing: [p5.js](https://p5js.org/)
